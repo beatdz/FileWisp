@@ -77,15 +77,15 @@ menganggap sudah ada orang yang memeriksa setiap baris kode, atau penutur asli s
 dari Anda sangat diterima.
 
 <!-- facts -->
-**Bahkan halaman GitHub ini dan README ini pun ditulis oleh AI.** Untuk bagian manusianya, beatdz menyebutnya “ngồi chơi xơi nước”, ungkapan bahasa Vietnam yang berarti duduk santai sambil minum sementara yang lain bekerja.
+**Bahkan halaman GitHub ini dan README ini pun ditulis oleh AI.** Untuk bagian manusianya, beatdz menyebutnya “ngồi chơi xơi nước”. Secara harfiah “duduk-duduk santai sambil minum air”, ini ungkapan Vietnam untuk orang yang tidak bekerja sama sekali tetapi tetap makan dan ikut menikmati hasilnya. Biasanya bernada sindiran bagi orang malas dan orang yang hanya menumpang hidup.
 
 <table>
 <tr><td>Model AI</td><td>Claude Opus 5.6. Sebagian besar terjemahan dikerjakan agen pembantu dengan Claude Sonnet 5.6</td></tr>
 <tr><td>Setelan effort</td><td><code>xhigh</code>, untuk seluruh pekerjaan</td></tr>
 <tr><td>Mulai</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
-<tr><td>Selesai (versi 0.0.1)</td><td>2027-01-02 01:51 (UTC+7)</td></tr>
-<tr><td>Waktu pengerjaan</td><td>sekitar 2 jam 33 menit, dari permintaan pertama sampai rilis ini</td></tr>
-<tr><td>Biaya</td><td>sekitar 89 dolar AS pemakaian AI menurut harga API publik Anthropic, dihitung dari log sesi. Ini perkiraan, bukan tagihan</td></tr>
+<tr><td>Selesai (versi 0.0.1)</td><td>2027-01-02 01:53 (UTC+7)</td></tr>
+<tr><td>Waktu pengerjaan</td><td>sekitar 2 jam 36 menit, dari permintaan pertama sampai rilis ini</td></tr>
+<tr><td>Biaya</td><td>sekitar 90 dolar AS pemakaian AI menurut harga API publik Anthropic, dihitung dari log sesi. Ini perkiraan, bukan tagihan</td></tr>
 </table>
 <!-- /facts -->
 
@@ -94,6 +94,9 @@ pencarian file bisa dilakukan. Keinginannya adalah membuat sesuatu yang lebih ce
 tujuan, bukan hasil uji: FileWisp masih baru, belum pernah diukur perbandingannya dengan Everything, dan Everything bisa
 melakukan banyak hal yang tidak bisa dilakukan FileWisp. FileWisp tidak memuat kode apa pun dari Everything dan tidak
 berhubungan dengan voidtools.
+
+<!-- thanks -->
+**Terima kasih kepada [Everything](https://www.voidtools.com) dari voidtools** atas idenya dan atas produk yang sangat bagus. Everything sangat layak dicoba sebelum Anda memakai FileWisp.
 
 ## Selengkapnya
 

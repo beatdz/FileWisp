@@ -72,19 +72,22 @@
 FileWisp, yapay zekâ tarafından yapılmış bir üründür. Fikir bir kullanıcıya, [beatdz](https://github.com/beatdz) adlı kullanıcıya ait; yapay zekâya ne yapması gerektiğini de bu kullanıcı söyledi. Yapay zekâ, yani Anthropic'in Claude'u (Claude Code aracılığıyla), programı Rust diliyle yazdı; testleri, bu metinleri ve bütün çevirileri de o hazırladı. Kullanıcı uygulamayı denedi ve yön verdi. Kodun her satırını bir insanın kontrol ettiğini ya da çevirileri ana dili o olan kişilerin gözden geçirdiğini varsaymayın. Düzeltmeleriniz memnuniyetle karşılanır.
 
 <!-- facts -->
-**Bu GitHub sayfasını ve bu README dosyasını bile yapay zekâ yazdı.** İşin insana düşen kısmını beatdz şöyle anlatıyor: “ngồi chơi xơi nước”. Vietnamca bir deyim: işi başkası yaparken oturup keyifle bir şeyler içmek.
+**Bu GitHub sayfasını ve bu README dosyasını bile yapay zekâ yazdı.** İşin insana düşen kısmını beatdz şöyle anlatıyor: “ngồi chơi xơi nước”. Kelimesi kelimesine “boş boş oturup su içmek” demek olan bu Vietnamca deyim, hiç çalışmadığı hâlde yiyip içen ve nimetlerden yararlanan kişiyi anlatır. Genellikle tembellerle ve hazıra konanlarla alay etmek için söylenir.
 
 <table>
 <tr><td>Yapay zekâ modeli</td><td>Claude Opus 5.6. Çevirilerin çoğunu Claude Sonnet 5.6 kullanan yardımcı ajanlar yaptı</td></tr>
 <tr><td>Effort ayarı</td><td><code>xhigh</code>, işin tamamında</td></tr>
 <tr><td>Başlangıç</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
-<tr><td>Bitiş (sürüm 0.0.1)</td><td>2027-01-02 01:51 (UTC+7)</td></tr>
-<tr><td>Harcanan süre</td><td>ilk istekten bu sürüme kadar yaklaşık 2 sa 33 dk</td></tr>
-<tr><td>Maliyet</td><td>oturum kaydından, Anthropic’in herkese açık API fiyatlarıyla hesaplanan yaklaşık 89 ABD doları yapay zekâ kullanımı. Bu bir tahmindir, fatura değildir</td></tr>
+<tr><td>Bitiş (sürüm 0.0.1)</td><td>2027-01-02 01:53 (UTC+7)</td></tr>
+<tr><td>Harcanan süre</td><td>ilk istekten bu sürüme kadar yaklaşık 2 sa 36 dk</td></tr>
+<tr><td>Maliyet</td><td>oturum kaydından, Anthropic’in herkese açık API fiyatlarıyla hesaplanan yaklaşık 90 ABD doları yapay zekâ kullanımı. Bu bir tahmindir, fatura değildir</td></tr>
 </table>
 <!-- /facts -->
 
 **Fikir, voidtools'un [Everything](https://www.voidtools.com) programından geliyor**; dosya aramanın ne kadar hızlı olabileceğini gösteren program oydu. İstek, daha hızlı, daha hafif ve daha iyi bir şey yapmaktı. Bu bir hedeftir, test sonucu değil: FileWisp yeni bir program, Everything ile karşılaştırmalı olarak ölçülmedi ve Everything, FileWisp'in yapamadığı pek çok şeyi yapabiliyor. FileWisp, Everything'den hiçbir kod içermez ve voidtools ile hiçbir bağlantısı yoktur.
+
+<!-- thanks -->
+**voidtools’un [Everything](https://www.voidtools.com) programına teşekkürler:** hem fikir için hem de çok iyi bir ürün olduğu için. FileWisp’i kullanmadan önce Everything’i denemeye kesinlikle değer.
 
 ## Daha fazlası
 

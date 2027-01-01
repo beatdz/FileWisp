@@ -74,15 +74,15 @@ texts and all translations. The user tried the app and gave directions. Do not a
 line of code, or that native speakers have checked the translations. Corrections are welcome.
 
 <!-- facts -->
-**Even this GitHub page and this README were written by the AI.** beatdz’s own words for the human part of the job: “ngồi chơi xơi nước”, Vietnamese for sitting back with a drink while someone else does the work.
+**Even this GitHub page and this README were written by the AI.** beatdz’s own words for the human part of the job: “ngồi chơi xơi nước”. Literally “sitting around and sipping water”, it is a Vietnamese idiom for doing no work at all and still being fed and enjoying the benefits. It is usually said mockingly, about lazy people and freeloaders.
 
 <table>
 <tr><td>AI model</td><td>Claude Opus 5.6. Helpers running Claude Sonnet 5.6 did most of the translating</td></tr>
 <tr><td>Effort setting</td><td><code>xhigh</code>, for all of the work</td></tr>
 <tr><td>Started</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
-<tr><td>Finished (version 0.0.1)</td><td>2027-01-02 01:51 (UTC+7)</td></tr>
-<tr><td>Time spent</td><td>about 2 h 33 min, from the first request to this release</td></tr>
-<tr><td>Cost</td><td>about US$89 of AI usage at Anthropic’s public API prices, worked out from the session log. It is an estimate, not a bill</td></tr>
+<tr><td>Finished (version 0.0.1)</td><td>2027-01-02 01:53 (UTC+7)</td></tr>
+<tr><td>Time spent</td><td>about 2 h 36 min, from the first request to this release</td></tr>
+<tr><td>Cost</td><td>about US$90 of AI usage at Anthropic’s public API prices, worked out from the session log. It is an estimate, not a bill</td></tr>
 </table>
 <!-- /facts -->
 
@@ -90,6 +90,9 @@ line of code, or that native speakers have checked the translations. Corrections
 search can be. The wish was for something faster, lighter and better. That is the goal, not a test result: FileWisp is
 new, it has not been measured against Everything, and Everything can do many things that FileWisp cannot. FileWisp
 contains no code from Everything and has no connection with voidtools.
+
+<!-- thanks -->
+**Thank you to [Everything](https://www.voidtools.com) and voidtools** for the idea and for a very good product. It is well worth trying Everything before you use FileWisp.
 
 ---
 

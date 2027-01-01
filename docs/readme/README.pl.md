@@ -72,19 +72,22 @@
 FileWisp to produkt stworzony przez sztuczną inteligencję. Pomysł należy do użytkownika [beatdz](https://github.com/beatdz), który mówił sztucznej inteligencji, co ma zbudować. Sztuczna inteligencja Claude firmy Anthropic (przez Claude Code) napisała program w języku Rust, a także testy, te teksty i wszystkie tłumaczenia. Użytkownik wypróbowywał program i dawał wskazówki. Nie zakładaj, że człowiek sprawdził każdą linijkę kodu ani że tłumaczenia sprawdziły osoby, dla których to język ojczysty. Poprawki są mile widziane.
 
 <!-- facts -->
-**Nawet tę stronę GitHub i ten plik README napisała sztuczna inteligencja.** Ludzką część pracy beatdz opisuje słowami “ngồi chơi xơi nước”. To po wietnamsku mniej więcej: siedzieć i popijać wodę, gdy pracuje ktoś inny.
+**Nawet tę stronę GitHub i ten plik README napisała sztuczna inteligencja.** Ludzką część pracy beatdz opisuje słowami “ngồi chơi xơi nước”. Dosłownie „siedzieć bezczynnie i popijać wodę”: to wietnamski idiom o kimś, kto w ogóle nie pracuje, a mimo to ma co jeść i korzysta z efektów. Zwykle mówi się tak kpiąco o leniach i darmozjadach.
 
 <table>
 <tr><td>Model AI</td><td>Claude Opus 5.6. Większość tłumaczeń wykonali pomocniczy agenci korzystający z Claude Sonnet 5.6</td></tr>
 <tr><td>Ustawienie effort</td><td><code>xhigh</code>, dla całej pracy</td></tr>
 <tr><td>Początek</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
-<tr><td>Koniec (wersja 0.0.1)</td><td>2027-01-02 01:51 (UTC+7)</td></tr>
-<tr><td>Czas pracy</td><td>około 2 godz. 33 min, od pierwszego polecenia do tego wydania</td></tr>
-<tr><td>Koszt</td><td>około 89 USD za użycie AI według publicznych cen API firmy Anthropic, obliczone na podstawie dziennika sesji. To szacunek, a nie rachunek</td></tr>
+<tr><td>Koniec (wersja 0.0.1)</td><td>2027-01-02 01:53 (UTC+7)</td></tr>
+<tr><td>Czas pracy</td><td>około 2 godz. 36 min, od pierwszego polecenia do tego wydania</td></tr>
+<tr><td>Koszt</td><td>około 90 USD za użycie AI według publicznych cen API firmy Anthropic, obliczone na podstawie dziennika sesji. To szacunek, a nie rachunek</td></tr>
 </table>
 <!-- /facts -->
 
 **Pomysł pochodzi od programu [Everything](https://www.voidtools.com) od voidtools**, który pokazał, jak szybkie może być wyszukiwanie plików. Chodziło o to, by powstało coś szybszego, lżejszego i lepszego. To cel, a nie wynik testów: FileWisp jest nowy, nie porównano go z Everything w pomiarach, a Everything potrafi wiele rzeczy, których FileWisp nie potrafi. FileWisp nie zawiera kodu z Everything i nie ma żadnego związku z voidtools.
+
+<!-- thanks -->
+**Dziękujemy [Everything](https://www.voidtools.com) od voidtools** za pomysł i za bardzo dobry produkt. Naprawdę warto wypróbować Everything, zanim zaczniesz używać FileWisp.
 
 ## Więcej informacji
 

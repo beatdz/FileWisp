@@ -14,4 +14,7 @@ code, tests and documents at `xhigh` effort, and helpers running Claude Sonnet 5
 time spent and cost are in the README. Do not assume that a person has checked every line of code, or that native
 speakers have checked the translations.
 
-Inspired by Everything from voidtools, with no connection to it. Free for any use, under MIT or the Unlicense.
+Thank you to [Everything](https://www.voidtools.com) and voidtools for the idea and for a very good product, well worth
+trying before you use FileWisp. FileWisp has no connection with voidtools.
+
+Free for any use, under MIT or the Unlicense.

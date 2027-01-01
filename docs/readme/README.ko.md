@@ -74,15 +74,15 @@ FileWisp는 AI가 만든 제품입니다. 사용자 [beatdz](https://github.com/
 검토했다고 생각하지 마세요. 잘못된 점을 알려 주시면 감사하겠습니다.
 
 <!-- facts -->
-**이 GitHub 페이지와 이 README도 AI가 썼습니다.** 사람이 한 일을 beatdz는 “ngồi chơi xơi nước”라고 표현했습니다. 일은 남에게 맡기고 편히 앉아 물이나 마신다는 뜻의 베트남어 표현입니다.
+**이 GitHub 페이지와 이 README도 AI가 썼습니다.** 사람이 한 일을 beatdz는 “ngồi chơi xơi nước”라고 표현했습니다. 직역하면 ‘놀고앉아 물이나 마신다’는 베트남어 관용구로, 아무 일도 하지 않으면서 먹고 누리는 것을 가리킵니다. 보통 게으른 사람이나 무위도식하는 사람을 비꼬는 말입니다.
 
 <table>
 <tr><td>AI 모델</td><td>Claude Opus 5.6. 번역은 대부분 Claude Sonnet 5.6을 사용하는 보조 에이전트가 맡음</td></tr>
 <tr><td>Effort 설정</td><td><code>xhigh</code>, 모든 작업에 적용</td></tr>
 <tr><td>시작</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
-<tr><td>완료(버전 0.0.1)</td><td>2027-01-02 01:51 (UTC+7)</td></tr>
-<tr><td>걸린 시간</td><td>약 2시간 33분(첫 요청부터 이 릴리스까지)</td></tr>
-<tr><td>비용</td><td>AI 사용량 약 89달러. 세션 기록을 바탕으로 Anthropic의 공개 API 가격으로 환산한 추정치이며 청구 금액이 아닙니다</td></tr>
+<tr><td>완료(버전 0.0.1)</td><td>2027-01-02 01:53 (UTC+7)</td></tr>
+<tr><td>걸린 시간</td><td>약 2시간 36분(첫 요청부터 이 릴리스까지)</td></tr>
+<tr><td>비용</td><td>AI 사용량 약 90달러. 세션 기록을 바탕으로 Anthropic의 공개 API 가격으로 환산한 추정치이며 청구 금액이 아닙니다</td></tr>
 </table>
 <!-- /facts -->
 
@@ -90,6 +90,9 @@ FileWisp는 AI가 만든 제품입니다. 사용자 [beatdz](https://github.com/
 프로그램입니다. 더 빠르고, 더 가볍고, 더 좋은 것을 만들고 싶었습니다. 이는 목표일 뿐 시험 결과가 아닙니다. FileWisp는
 새 프로그램이고 Everything과 비교해 측정한 적이 없으며, Everything은 FileWisp가 못 하는 많은 일을 할 수 있습니다.
 FileWisp에는 Everything의 코드가 전혀 없고, voidtools와 아무 관계가 없습니다.
+
+<!-- thanks -->
+**voidtools의 [Everything](https://www.voidtools.com)에 감사드립니다.** 아이디어를 주었을 뿐 아니라 제품 자체도 매우 훌륭합니다. FileWisp를 쓰기 전에 Everything을 먼저 써 볼 만한 가치가 충분합니다.
 
 ## 더 보기
 

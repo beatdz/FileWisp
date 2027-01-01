@@ -77,15 +77,15 @@ beatdz hat das Programm ausprobiert und die Richtung vorgegeben. Gehen Sie nicht
 Codezeile geprüft hat oder dass Muttersprachler die Übersetzungen geprüft haben. Korrekturen sind willkommen.
 
 <!-- facts -->
-**Sogar diese GitHub-Seite und dieses README hat die KI geschrieben.** Den menschlichen Teil der Arbeit beschreibt beatdz so: “ngồi chơi xơi nước”. Das ist Vietnamesisch und heißt so viel wie gemütlich dasitzen und etwas trinken, während jemand anderes die Arbeit macht.
+**Sogar diese GitHub-Seite und dieses README hat die KI geschrieben.** Den menschlichen Teil der Arbeit beschreibt beatdz so: “ngồi chơi xơi nước”. Wörtlich „herumsitzen und Wasser trinken“, ist das eine vietnamesische Redewendung für jemanden, der gar nicht arbeitet und trotzdem versorgt wird und mitgenießt. Sie ist meist spöttisch gemeint und zielt auf Faulenzer und Schmarotzer.
 
 <table>
 <tr><td>KI-Modell</td><td>Claude Opus 5.6. Den größten Teil der Übersetzungen haben Hilfsagenten mit Claude Sonnet 5.6 gemacht</td></tr>
 <tr><td>Effort-Einstellung</td><td><code>xhigh</code>, für die gesamte Arbeit</td></tr>
 <tr><td>Beginn</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
-<tr><td>Ende (Version 0.0.1)</td><td>2027-01-02 01:51 (UTC+7)</td></tr>
-<tr><td>Zeitaufwand</td><td>etwa 2 Std. 33 Min., von der ersten Anfrage bis zu dieser Version</td></tr>
-<tr><td>Kosten</td><td>etwa 89 US-Dollar KI-Nutzung zu den öffentlichen API-Preisen von Anthropic, berechnet aus dem Sitzungsprotokoll. Das ist eine Schätzung, keine Rechnung</td></tr>
+<tr><td>Ende (Version 0.0.1)</td><td>2027-01-02 01:53 (UTC+7)</td></tr>
+<tr><td>Zeitaufwand</td><td>etwa 2 Std. 36 Min., von der ersten Anfrage bis zu dieser Version</td></tr>
+<tr><td>Kosten</td><td>etwa 90 US-Dollar KI-Nutzung zu den öffentlichen API-Preisen von Anthropic, berechnet aus dem Sitzungsprotokoll. Das ist eine Schätzung, keine Rechnung</td></tr>
 </table>
 <!-- /facts -->
 
@@ -93,6 +93,9 @@ Codezeile geprüft hat oder dass Muttersprachler die Übersetzungen geprüft hab
 eine Dateisuche sein kann. Gewünscht war etwas Schnelleres, Leichteres und Besseres. Das ist das Ziel, kein
 Testergebnis: FileWisp ist neu, wurde nicht im Vergleich mit Everything gemessen, und Everything kann vieles, was
 FileWisp nicht kann. FileWisp enthält keinen Code von Everything und hat nichts mit voidtools zu tun.
+
+<!-- thanks -->
+**Danke an [Everything](https://www.voidtools.com) von voidtools** für die Idee und für ein sehr gutes Produkt. Es lohnt sich sehr, Everything auszuprobieren, bevor Sie FileWisp verwenden.
 
 ## Mehr
 

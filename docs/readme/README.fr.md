@@ -77,15 +77,15 @@ personne a vérifié chaque ligne de code, ni que des locuteurs natifs ont véri
 les bienvenues.
 
 <!-- facts -->
-**Même cette page GitHub et ce README ont été écrits par l’IA.** Pour décrire la part humaine du travail, beatdz dit : “ngồi chơi xơi nước”, une expression vietnamienne qui signifie rester assis à siroter un verre pendant qu’un autre travaille.
+**Même cette page GitHub et ce README ont été écrits par l’IA.** Pour décrire la part humaine du travail, beatdz dit : “ngồi chơi xơi nước”. Littéralement « rester assis à ne rien faire et boire de l’eau », c’est une expression vietnamienne pour qui ne travaille pas du tout mais mange et profite quand même. Elle est en général moqueuse et vise les paresseux et les profiteurs.
 
 <table>
 <tr><td>Modèle d’IA</td><td>Claude Opus 5.6. Des agents auxiliaires utilisant Claude Sonnet 5.6 ont fait la plus grande partie des traductions</td></tr>
 <tr><td>Niveau d’effort (effort)</td><td><code>xhigh</code>, pour tout le travail</td></tr>
 <tr><td>Début</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
-<tr><td>Fin (version 0.0.1)</td><td>2027-01-02 01:51 (UTC+7)</td></tr>
-<tr><td>Temps passé</td><td>environ 2 h 33 min, de la première demande à cette version</td></tr>
-<tr><td>Coût</td><td>environ 89 USD d’utilisation de l’IA aux prix publics de l’API d’Anthropic, calculés à partir du journal de la session. C’est une estimation, pas une facture</td></tr>
+<tr><td>Fin (version 0.0.1)</td><td>2027-01-02 01:53 (UTC+7)</td></tr>
+<tr><td>Temps passé</td><td>environ 2 h 36 min, de la première demande à cette version</td></tr>
+<tr><td>Coût</td><td>environ 90 USD d’utilisation de l’IA aux prix publics de l’API d’Anthropic, calculés à partir du journal de la session. C’est une estimation, pas une facture</td></tr>
 </table>
 <!-- /facts -->
 
@@ -94,6 +94,9 @@ recherche de fichiers peut être rapide. L’envie était d’avoir quelque chos
 C’est un objectif, pas le résultat d’un test : FileWisp est nouveau, il n’a pas été mesuré face à Everything, et
 Everything sait faire beaucoup de choses que FileWisp ne sait pas faire. FileWisp ne contient aucun code d’Everything et
 n’a aucun lien avec voidtools.
+
+<!-- thanks -->
+**Merci à [Everything](https://www.voidtools.com), de voidtools,** pour l’idée et pour un très bon produit. Everything mérite vraiment d’être essayé avant d’utiliser FileWisp.
 
 ## En savoir plus
 

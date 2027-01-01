@@ -75,15 +75,15 @@ FileWisp は AI が作った製品です。ユーザーの [beatdz](https://gith
 修正のご指摘を歓迎します。
 
 <!-- facts -->
-**この GitHub ページも、この README も AI が書きました。** 人間の担当について、beatdz 本人の言葉は “ngồi chơi xơi nước”。ベトナム語で、のんびり座ってお茶でも飲みながら、仕事は人任せという意味です。
+**この GitHub ページも、この README も AI が書きました。** 人間の担当について、beatdz 本人の言葉は “ngồi chơi xơi nước”。直訳は「のんきに座って水を飲む」。まったく働かないのに、食べるに困らず恩恵も受けることを指すベトナム語の慣用句で、ふつうは怠け者やただ飯食いを皮肉って使います。
 
 <table>
 <tr><td>AI モデル</td><td>Claude Opus 5.6。翻訳の大部分は Claude Sonnet 5.6 で動く補助エージェントが担当</td></tr>
 <tr><td>Effort 設定</td><td><code>xhigh</code>、すべての作業で使用</td></tr>
 <tr><td>開始</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
-<tr><td>完了（バージョン 0.0.1）</td><td>2027-01-02 01:51 (UTC+7)</td></tr>
-<tr><td>かかった時間</td><td>約 2 時間 33 分（最初の依頼からこのリリースまで）</td></tr>
-<tr><td>費用</td><td>AI の利用量は約 89 米ドル。セッションの記録から Anthropic の公開 API 価格で換算した推定額で、請求額ではありません</td></tr>
+<tr><td>完了（バージョン 0.0.1）</td><td>2027-01-02 01:53 (UTC+7)</td></tr>
+<tr><td>かかった時間</td><td>約 2 時間 36 分（最初の依頼からこのリリースまで）</td></tr>
+<tr><td>費用</td><td>AI の利用量は約 90 米ドル。セッションの記録から Anthropic の公開 API 価格で換算した推定額で、請求額ではありません</td></tr>
 </table>
 <!-- /facts -->
 
@@ -91,6 +91,9 @@ FileWisp は AI が作った製品です。ユーザーの [beatdz](https://gith
 目指したのは、より速く、より軽く、より良いものでした。ただし、これは目標であって測定結果ではありません。FileWisp は新しいソフトで、
 Everything との比較測定はしていません。また、Everything には FileWisp にできないことがたくさんあります。FileWisp には
 Everything のコードは一切含まれておらず、voidtools とは何の関係もありません。
+
+<!-- thanks -->
+**voidtools の [Everything](https://www.voidtools.com) に感謝します。** アイデアをもらっただけでなく、製品としてもとても優れています。FileWisp を使う前に、ぜひ一度 Everything を試してみてください。
 
 ## くわしく
 

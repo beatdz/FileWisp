@@ -73,15 +73,15 @@ FileWisp 是一款由 AI 制作的产品。用户 [beatdz](https://github.com/be
 用户试用了软件并给出指示。请不要以为每一行代码都有人检查过，也不要以为翻译经过了母语者校对。欢迎指正。
 
 <!-- facts -->
-**就连这个 GitHub 页面和这份 README 也是 AI 写的。** 至于人的那部分工作，beatdz 自己的说法是 “ngồi chơi xơi nước”，这是越南语俗语，意思是悠闲地坐着喝水，活儿都由别人干。
+**就连这个 GitHub 页面和这份 README 也是 AI 写的。** 至于人的那部分工作，beatdz 自己的说法是 “ngồi chơi xơi nước”。这句越南语俗语字面意思是“闲坐着喝水”，指什么活都不干，却照样有吃有享。它通常带有讽刺意味，用来挖苦懒人和吃闲饭的人。
 
 <table>
 <tr><td>AI 模型</td><td>Claude Opus 5.6。大部分翻译由运行 Claude Sonnet 5.6 的辅助代理完成</td></tr>
 <tr><td>Effort 设置</td><td><code>xhigh</code>，全部工作均使用此设置</td></tr>
 <tr><td>开始</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
-<tr><td>完成（0.0.1 版）</td><td>2027-01-02 01:51 (UTC+7)</td></tr>
-<tr><td>用时</td><td>约 2 小时 33 分钟，从第一个要求到本次发布</td></tr>
-<tr><td>费用</td><td>约 89 美元的 AI 用量，根据会话日志按 Anthropic 公开的 API 价格折算。这是估算，不是账单</td></tr>
+<tr><td>完成（0.0.1 版）</td><td>2027-01-02 01:53 (UTC+7)</td></tr>
+<tr><td>用时</td><td>约 2 小时 36 分钟，从第一个要求到本次发布</td></tr>
+<tr><td>费用</td><td>约 90 美元的 AI 用量，根据会话日志按 Anthropic 公开的 API 价格折算。这是估算，不是账单</td></tr>
 </table>
 <!-- /facts -->
 
@@ -89,6 +89,9 @@ FileWisp 是一款由 AI 制作的产品。用户 [beatdz](https://github.com/be
 当初的愿望是做出更快、更轻、更好的工具。这只是目标，不是测试结果：FileWisp 是一款新软件，没有和 Everything
 做过对比测试，而且 Everything 能做很多 FileWisp 做不到的事。FileWisp 不包含任何来自 Everything 的代码，
 和 voidtools 没有任何关系。
+
+<!-- thanks -->
+**感谢 voidtools 的 [Everything](https://www.voidtools.com)** 带来的灵感，它也是一款非常出色的产品。在使用 FileWisp 之前，很值得先体验一下 Everything。
 
 ## 更多
 
