@@ -9,8 +9,9 @@ them. Check your file before you run it:
 Use `windows-x64` on almost every PC, `windows-x86` on 32-bit Windows, and `windows-arm64` on a PC with an ARM chip such
 as Snapdragon.
 
-**Made by AI.** A user, beatdz, had the idea and told the AI what to build. Claude, an AI by Anthropic, wrote the code,
-tests, documents and translations. Do not assume that a person has checked every line of code, or that native speakers
-have checked the translations.
+**Made by AI.** A user, beatdz, had the idea and told the AI what to build. Claude Opus 5.6, an AI by Anthropic, wrote the
+code, tests and documents at `xhigh` effort, and helpers running Claude Sonnet 5.6 did most of the translating. Dates,
+time spent and cost are in the README. Do not assume that a person has checked every line of code, or that native
+speakers have checked the translations.
 
 Inspired by Everything from voidtools, with no connection to it. Free for any use, under MIT or the Unlicense.

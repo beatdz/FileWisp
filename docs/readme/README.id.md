@@ -4,6 +4,8 @@
 
 <p align="center"><b>Temukan file apa pun di PC begitu Anda mengetik namanya.</b> Gratis, kecil, tanpa iklan, tanpa internet. Untuk Windows 10 dan 11.</p>
 
+<p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
+
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
 [简体中文](README.zh-Hans.md) ·
@@ -73,6 +75,19 @@ AI apa yang harus dibuat. AI tersebut, Claude dari Anthropic (lewat Claude Code)
 beserta pengujian, teks-teks ini, dan semua terjemahan. Pengguna mencoba aplikasinya dan memberi arahan. Jangan
 menganggap sudah ada orang yang memeriksa setiap baris kode, atau penutur asli sudah memeriksa terjemahannya. Koreksi
 dari Anda sangat diterima.
+
+<!-- facts -->
+
+| | |
+|---|---|
+| Model AI | Claude Opus 5.6. Sebagian besar terjemahan dikerjakan agen pembantu dengan Claude Sonnet 5.6 |
+| Setelan effort | `xhigh`, untuk seluruh pekerjaan |
+| Mulai | 2027-01-01 23:17 (UTC+7) |
+| Selesai (versi 0.0.1) | 2027-01-02 01:49 (UTC+7) |
+| Waktu pengerjaan | sekitar 2 jam 31 menit, dari permintaan pertama sampai rilis ini |
+| Biaya | sekitar 88 dolar AS pemakaian AI menurut harga API publik Anthropic, dihitung dari log sesi. Ini perkiraan, bukan tagihan |
+
+<!-- /facts -->
 
 **Idenya berasal dari [Everything](https://www.voidtools.com) buatan voidtools**, program yang menunjukkan betapa cepatnya
 pencarian file bisa dilakukan. Keinginannya adalah membuat sesuatu yang lebih cepat, lebih ringan, dan lebih baik. Itu

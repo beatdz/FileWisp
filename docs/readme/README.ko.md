@@ -4,6 +4,8 @@
 
 <p align="center"><b>이름을 입력하는 순간 PC의 어떤 파일이든 찾아 줍니다.</b> 무료이고 가벼우며, 광고가 없고 인터넷을 쓰지 않습니다. Windows 10 및 11용입니다.</p>
 
+<p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
+
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
 [简体中文](README.zh-Hans.md) ·
@@ -70,6 +72,19 @@ FileWisp는 AI가 만든 제품입니다. 사용자 [beatdz](https://github.com/
 알려 주었습니다. Anthropic의 AI인 Claude가(Claude Code를 통해) 프로그램을 Rust로 작성했고, 테스트와 이 글, 모든 번역도
 만들었습니다. 사용자는 앱을 직접 써 보고 방향을 제시했습니다. 사람이 코드를 한 줄 한 줄 확인했다거나 원어민이 번역을
 검토했다고 생각하지 마세요. 잘못된 점을 알려 주시면 감사하겠습니다.
+
+<!-- facts -->
+
+| | |
+|---|---|
+| AI 모델 | Claude Opus 5.6. 번역은 대부분 Claude Sonnet 5.6을 사용하는 보조 에이전트가 맡음 |
+| Effort 설정 | `xhigh`, 모든 작업에 적용 |
+| 시작 | 2027-01-01 23:17 (UTC+7) |
+| 완료(버전 0.0.1) | 2027-01-02 01:49 (UTC+7) |
+| 걸린 시간 | 약 2시간 31분(첫 요청부터 이 릴리스까지) |
+| 비용 | AI 사용량 약 88달러. 세션 기록을 바탕으로 Anthropic의 공개 API 가격으로 환산한 추정치이며 청구 금액이 아닙니다 |
+
+<!-- /facts -->
 
 **아이디어는 voidtools의 [Everything](https://www.voidtools.com)에서 왔습니다**. 파일 검색이 얼마나 빠를 수 있는지 보여 준
 프로그램입니다. 더 빠르고, 더 가볍고, 더 좋은 것을 만들고 싶었습니다. 이는 목표일 뿐 시험 결과가 아닙니다. FileWisp는

@@ -4,6 +4,8 @@
 
 <p align="center"><b>输入文件名，立刻找到电脑里的任何文件。</b> 免费、小巧、没有广告、不联网。适用于 Windows 10 和 11。</p>
 
+<p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
+
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
 **简体中文** ·
@@ -69,6 +71,19 @@
 FileWisp 是一款由 AI 制作的产品。用户 [beatdz](https://github.com/beatdz) 提出想法，并告诉 AI 要做什么。
 这个 AI 是 Anthropic 的 Claude（通过 Claude Code），它用 Rust 编写了程序，还有测试、这些文字和所有翻译。
 用户试用了软件并给出指示。请不要以为每一行代码都有人检查过，也不要以为翻译经过了母语者校对。欢迎指正。
+
+<!-- facts -->
+
+| | |
+|---|---|
+| AI 模型 | Claude Opus 5.6。大部分翻译由运行 Claude Sonnet 5.6 的辅助代理完成 |
+| Effort 设置 | `xhigh`，全部工作均使用此设置 |
+| 开始 | 2027-01-01 23:17 (UTC+7) |
+| 完成（0.0.1 版） | 2027-01-02 01:49 (UTC+7) |
+| 用时 | 约 2 小时 31 分钟，从第一个要求到本次发布 |
+| 费用 | 约 88 美元的 AI 用量，根据会话日志按 Anthropic 公开的 API 价格折算。这是估算，不是账单 |
+
+<!-- /facts -->
 
 **创意来自 voidtools 的 [Everything](https://www.voidtools.com)**，这款软件让人看到文件搜索可以有多快。
 当初的愿望是做出更快、更轻、更好的工具。这只是目标，不是测试结果：FileWisp 是一款新软件，没有和 Everything

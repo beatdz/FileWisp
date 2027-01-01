@@ -4,6 +4,8 @@
 
 <p align="center"><b>Find any file on your PC the moment you type its name.</b> Free, small, no ads, no internet. For Windows 10 and 11.</p>
 
+<p align="center" dir="ltr">From Vietnam with Love <img src="docs/vietnam.svg" height="14" alt="🇻🇳"></p>
+
 [Tiếng Việt](docs/readme/README.vi.md) ·
 [简体中文](docs/readme/README.zh-Hans.md) ·
 [繁體中文](docs/readme/README.zh-Hant.md) ·
@@ -70,6 +72,19 @@ FileWisp is a product made by AI. A user, [beatdz](https://github.com/beatdz), h
 build. The AI, Claude from Anthropic (through Claude Code), wrote the program in Rust, together with the tests, these
 texts and all translations. The user tried the app and gave directions. Do not assume that a person has checked every
 line of code, or that native speakers have checked the translations. Corrections are welcome.
+
+<!-- facts -->
+
+| | |
+|---|---|
+| AI model | Claude Opus 5.6. Helpers running Claude Sonnet 5.6 did most of the translating |
+| Effort setting | `xhigh`, for all of the work |
+| Started | 2027-01-01 23:17 (UTC+7) |
+| Finished (version 0.0.1) | 2027-01-02 01:49 (UTC+7) |
+| Time spent | about 2 h 31 min, from the first request to this release |
+| Cost | about US$88 of AI usage at Anthropic’s public API prices, worked out from the session log. It is an estimate, not a bill |
+
+<!-- /facts -->
 
 **The idea comes from [Everything](https://www.voidtools.com) by voidtools**, the program that showed how fast file
 search can be. The wish was for something faster, lighter and better. That is the goal, not a test result: FileWisp is

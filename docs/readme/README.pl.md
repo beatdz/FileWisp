@@ -4,6 +4,8 @@
 
 <p align="center"><b>Znajdź każdy plik na komputerze, gdy tylko zaczniesz wpisywać jego nazwę.</b> Mały, darmowy program bez reklam i bez internetu. Dla Windows 10 i 11.</p>
 
+<p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
+
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
 [简体中文](README.zh-Hans.md) ·
@@ -68,6 +70,19 @@
 ## Program zrobiła sztuczna inteligencja i nie jest to ukrywane
 
 FileWisp to produkt stworzony przez sztuczną inteligencję. Pomysł należy do użytkownika [beatdz](https://github.com/beatdz), który mówił sztucznej inteligencji, co ma zbudować. Sztuczna inteligencja Claude firmy Anthropic (przez Claude Code) napisała program w języku Rust, a także testy, te teksty i wszystkie tłumaczenia. Użytkownik wypróbowywał program i dawał wskazówki. Nie zakładaj, że człowiek sprawdził każdą linijkę kodu ani że tłumaczenia sprawdziły osoby, dla których to język ojczysty. Poprawki są mile widziane.
+
+<!-- facts -->
+
+| | |
+|---|---|
+| Model AI | Claude Opus 5.6. Większość tłumaczeń wykonali pomocniczy agenci korzystający z Claude Sonnet 5.6 |
+| Ustawienie effort | `xhigh`, dla całej pracy |
+| Początek | 2027-01-01 23:17 (UTC+7) |
+| Koniec (wersja 0.0.1) | 2027-01-02 01:49 (UTC+7) |
+| Czas pracy | około 2 godz. 31 min, od pierwszego polecenia do tego wydania |
+| Koszt | około 88 USD za użycie AI według publicznych cen API firmy Anthropic, obliczone na podstawie dziennika sesji. To szacunek, a nie rachunek |
+
+<!-- /facts -->
 
 **Pomysł pochodzi od programu [Everything](https://www.voidtools.com) od voidtools**, który pokazał, jak szybkie może być wyszukiwanie plików. Chodziło o to, by powstało coś szybszego, lżejszego i lepszego. To cel, a nie wynik testów: FileWisp jest nowy, nie porównano go z Everything w pomiarach, a Everything potrafi wiele rzeczy, których FileWisp nie potrafi. FileWisp nie zawiera kodu z Everything i nie ma żadnego związku z voidtools.
 

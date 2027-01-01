@@ -4,6 +4,8 @@
 
 <p align="center"><b>名前を入力した瞬間に、PC の中のファイルが見つかります。</b> 無料で軽く、広告もインターネット接続もありません。Windows 10 と 11 に対応しています。</p>
 
+<p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
+
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
 [简体中文](README.zh-Hans.md) ·
@@ -71,6 +73,19 @@ FileWisp は AI が作った製品です。ユーザーの [beatdz](https://gith
 その AI は Anthropic の Claude (Claude Code を使用) で、プログラムを Rust で書き、テスト、この文章、すべての翻訳も作りました。
 ユーザーはアプリを試して指示を出しました。コードの全行を人が確認した、翻訳をネイティブ スピーカーが確認した、とは考えないでください。
 修正のご指摘を歓迎します。
+
+<!-- facts -->
+
+| | |
+|---|---|
+| AI モデル | Claude Opus 5.6。翻訳の大部分は Claude Sonnet 5.6 で動く補助エージェントが担当 |
+| Effort 設定 | `xhigh`、すべての作業で使用 |
+| 開始 | 2027-01-01 23:17 (UTC+7) |
+| 完了（バージョン 0.0.1） | 2027-01-02 01:49 (UTC+7) |
+| かかった時間 | 約 2 時間 31 分（最初の依頼からこのリリースまで） |
+| 費用 | AI の利用量は約 88 米ドル。セッションの記録から Anthropic の公開 API 価格で換算した推定額で、請求額ではありません |
+
+<!-- /facts -->
 
 **アイデアのもとは、voidtools の [Everything](https://www.voidtools.com) です**。ファイル検索がどれほど速くできるかを示したソフトです。
 目指したのは、より速く、より軽く、より良いものでした。ただし、これは目標であって測定結果ではありません。FileWisp は新しいソフトで、

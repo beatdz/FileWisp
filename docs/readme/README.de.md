@@ -4,6 +4,8 @@
 
 <p align="center"><b>Finden Sie jede Datei auf Ihrem PC, sobald Sie ihren Namen tippen.</b> Kostenlos, klein, ohne Werbung und ohne Internet. Für Windows 10 und 11.</p>
 
+<p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
+
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
 [简体中文](README.zh-Hans.md) ·
@@ -73,6 +75,19 @@ FileWisp ist ein Produkt, das von einer KI gemacht wurde. Die Idee hatte jemand,
 (über Claude Code), hat das Programm in Rust geschrieben, zusammen mit den Tests, diesen Texten und allen Übersetzungen.
 beatdz hat das Programm ausprobiert und die Richtung vorgegeben. Gehen Sie nicht davon aus, dass ein Mensch jede
 Codezeile geprüft hat oder dass Muttersprachler die Übersetzungen geprüft haben. Korrekturen sind willkommen.
+
+<!-- facts -->
+
+| | |
+|---|---|
+| KI-Modell | Claude Opus 5.6. Den größten Teil der Übersetzungen haben Hilfsagenten mit Claude Sonnet 5.6 gemacht |
+| Effort-Einstellung | `xhigh`, für die gesamte Arbeit |
+| Beginn | 2027-01-01 23:17 (UTC+7) |
+| Ende (Version 0.0.1) | 2027-01-02 01:49 (UTC+7) |
+| Zeitaufwand | etwa 2 Std. 31 Min., von der ersten Anfrage bis zu dieser Version |
+| Kosten | etwa 88 US-Dollar KI-Nutzung zu den öffentlichen API-Preisen von Anthropic, berechnet aus dem Sitzungsprotokoll. Das ist eine Schätzung, keine Rechnung |
+
+<!-- /facts -->
 
 **Die Idee stammt von [Everything](https://www.voidtools.com) von voidtools**, dem Programm, das gezeigt hat, wie schnell
 eine Dateisuche sein kann. Gewünscht war etwas Schnelleres, Leichteres und Besseres. Das ist das Ziel, kein

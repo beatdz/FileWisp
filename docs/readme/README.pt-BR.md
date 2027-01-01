@@ -4,6 +4,8 @@
 
 <p align="center"><b>Encontre qualquer arquivo do seu PC assim que digitar o nome.</b> Gratuito, pequeno, sem anúncios e sem internet. Para Windows 10 e 11.</p>
 
+<p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
+
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
 [简体中文](README.zh-Hans.md) ·
@@ -72,6 +74,19 @@ O FileWisp é um produto feito por IA. A ideia foi de [beatdz](https://github.co
 IA o que criar. A IA, o Claude, da Anthropic (por meio do Claude Code), escreveu o programa em Rust, junto com os testes,
 estes textos e todas as traduções. beatdz testou o programa e deu orientações. Não presuma que uma pessoa tenha conferido
 cada linha de código, nem que falantes nativos tenham revisado as traduções. Correções são bem-vindas.
+
+<!-- facts -->
+
+| | |
+|---|---|
+| Modelo de IA | Claude Opus 5.6. Agentes auxiliares com o Claude Sonnet 5.6 fizeram a maior parte das traduções |
+| Nível de esforço (effort) | `xhigh`, em todo o trabalho |
+| Início | 2027-01-01 23:17 (UTC+7) |
+| Fim (versão 0.0.1) | 2027-01-02 01:49 (UTC+7) |
+| Tempo gasto | cerca de 2 h 31 min, do primeiro pedido até esta versão |
+| Custo | cerca de US$ 88 de uso de IA pelos preços públicos da API da Anthropic, calculados a partir do registro da sessão. É uma estimativa, não uma fatura |
+
+<!-- /facts -->
 
 **A ideia vem do [Everything](https://www.voidtools.com), da voidtools**, o programa que mostrou como a busca de arquivos
 pode ser rápida. A vontade era ter algo mais rápido, mais leve e melhor. Esse é o objetivo, não o resultado de um teste:

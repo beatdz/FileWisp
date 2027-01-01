@@ -4,6 +4,8 @@
 
 <p align="center"><b>Trova qualsiasi file del tuo PC non appena ne scrivi il nome.</b> Gratuito, piccolo, senza pubblicità e senza Internet. Per Windows 10 e 11.</p>
 
+<p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
+
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
 [简体中文](README.zh-Hans.md) ·
@@ -73,6 +75,19 @@ all’IA cosa creare. L’IA, Claude di Anthropic (tramite Claude Code), ha scri
 questi testi e a tutte le traduzioni. beatdz ha provato il programma e ha dato le indicazioni. Non dare per scontato che
 una persona abbia controllato ogni riga di codice, né che dei madrelingua abbiano controllato le traduzioni. Le
 correzioni sono benvenute.
+
+<!-- facts -->
+
+| | |
+|---|---|
+| Modello di IA | Claude Opus 5.6. Agenti ausiliari con Claude Sonnet 5.6 hanno fatto la maggior parte delle traduzioni |
+| Livello di impegno (effort) | `xhigh`, per tutto il lavoro |
+| Inizio | 2027-01-01 23:17 (UTC+7) |
+| Fine (versione 0.0.1) | 2027-01-02 01:49 (UTC+7) |
+| Tempo impiegato | circa 2 h 31 min, dalla prima richiesta a questa versione |
+| Costo | circa 88 USD di utilizzo dell’IA ai prezzi pubblici dell’API di Anthropic, calcolati dal registro della sessione. È una stima, non una fattura |
+
+<!-- /facts -->
 
 **L’idea viene da [Everything](https://www.voidtools.com) di voidtools**, il programma che ha dimostrato quanto può essere
 veloce la ricerca dei file. Il desiderio era avere qualcosa di più veloce, più leggero e migliore. Questo è l’obiettivo,

@@ -4,6 +4,8 @@
 
 <p align="center"><b>Gõ tên là thấy ngay file trên máy.</b> Miễn phí, gọn nhẹ, không quảng cáo, không dùng mạng. Dành cho Windows 10 và 11.</p>
 
+<p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
+
 [English](../../README.md) ·
 **Tiếng Việt** ·
 [简体中文](README.zh-Hans.md) ·
@@ -71,6 +73,19 @@ FileWisp là sản phẩm do AI làm ra. Một người dùng, [beatdz](https://
 làm những gì. AI ở đây là Claude của Anthropic (qua Claude Code), đã viết chương trình bằng Rust, cùng các bài kiểm
 thử, những dòng chữ này và tất cả bản dịch. Người dùng đã thử ứng dụng và đưa ra chỉ dẫn. Đừng nghĩ rằng đã có người
 kiểm tra từng dòng code, hay người bản xứ đã kiểm tra các bản dịch. Rất mong bạn góp ý để sửa.
+
+<!-- facts -->
+
+| | |
+|---|---|
+| Mô hình AI | Claude Opus 5.6. Phần lớn việc dịch do các trợ lý phụ chạy Claude Sonnet 5.6 làm |
+| Mức effort | `xhigh`, cho toàn bộ công việc |
+| Bắt đầu | 2027-01-01 23:17 (UTC+7) |
+| Kết thúc (bản 0.0.1) | 2027-01-02 01:49 (UTC+7) |
+| Thời gian làm | khoảng 2 giờ 31 phút, từ yêu cầu đầu tiên đến bản phát hành này |
+| Chi phí | khoảng 88 USD tiền dùng AI, quy đổi theo giá API công khai của Anthropic từ nhật ký phiên làm việc. Đây là ước tính, không phải hoá đơn |
+
+<!-- /facts -->
 
 **Ý tưởng đến từ [Everything](https://www.voidtools.com) của voidtools**, phần mềm đã cho thấy việc tìm file có thể nhanh
 đến mức nào. Mong muốn là làm ra một thứ nhanh hơn, nhẹ hơn và tốt hơn. Đó là mục tiêu, không phải kết quả đo được:

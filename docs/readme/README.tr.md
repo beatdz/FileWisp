@@ -4,6 +4,8 @@
 
 <p align="center"><b>Bilgisayarınızdaki herhangi bir dosyayı, adını yazar yazmaz bulun.</b> Ücretsiz, küçük, reklamsız, internetsiz. Windows 10 ve 11 için.</p>
 
+<p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
+
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
 [简体中文](README.zh-Hans.md) ·
@@ -68,6 +70,19 @@
 ## Yapay zekâ yaptı, bunu saklamıyoruz
 
 FileWisp, yapay zekâ tarafından yapılmış bir üründür. Fikir bir kullanıcıya, [beatdz](https://github.com/beatdz) adlı kullanıcıya ait; yapay zekâya ne yapması gerektiğini de bu kullanıcı söyledi. Yapay zekâ, yani Anthropic'in Claude'u (Claude Code aracılığıyla), programı Rust diliyle yazdı; testleri, bu metinleri ve bütün çevirileri de o hazırladı. Kullanıcı uygulamayı denedi ve yön verdi. Kodun her satırını bir insanın kontrol ettiğini ya da çevirileri ana dili o olan kişilerin gözden geçirdiğini varsaymayın. Düzeltmeleriniz memnuniyetle karşılanır.
+
+<!-- facts -->
+
+| | |
+|---|---|
+| Yapay zekâ modeli | Claude Opus 5.6. Çevirilerin çoğunu Claude Sonnet 5.6 kullanan yardımcı ajanlar yaptı |
+| Effort ayarı | `xhigh`, işin tamamında |
+| Başlangıç | 2027-01-01 23:17 (UTC+7) |
+| Bitiş (sürüm 0.0.1) | 2027-01-02 01:49 (UTC+7) |
+| Harcanan süre | ilk istekten bu sürüme kadar yaklaşık 2 sa 31 dk |
+| Maliyet | oturum kaydından, Anthropic’in herkese açık API fiyatlarıyla hesaplanan yaklaşık 88 ABD doları yapay zekâ kullanımı. Bu bir tahmindir, fatura değildir |
+
+<!-- /facts -->
 
 **Fikir, voidtools'un [Everything](https://www.voidtools.com) programından geliyor**; dosya aramanın ne kadar hızlı olabileceğini gösteren program oydu. İstek, daha hızlı, daha hafif ve daha iyi bir şey yapmaktı. Bu bir hedeftir, test sonucu değil: FileWisp yeni bir program, Everything ile karşılaştırmalı olarak ölçülmedi ve Everything, FileWisp'in yapamadığı pek çok şeyi yapabiliyor. FileWisp, Everything'den hiçbir kod içermez ve voidtools ile hiçbir bağlantısı yoktur.
 
