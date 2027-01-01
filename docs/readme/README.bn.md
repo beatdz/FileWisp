@@ -93,6 +93,9 @@ FileWisp একটি AI-এর তৈরি প্রোগ্রাম। ভ�
 <!-- thanks -->
 **voidtools-এর [Everything](https://www.voidtools.com)-কে ধন্যবাদ**, এই ভাবনার জন্য এবং খুব ভালো একটি প্রোগ্রামের জন্য। FileWisp ব্যবহারের আগে Everything একবার চালিয়ে দেখা সত্যিই উচিত। দান করতে চাইলে FileWisp-এর বদলে [voidtools-কে দান করুন](https://www.voidtools.com/donate/)।
 
+<!-- star -->
+আর প্রথম স্টারটির জন্য [beatdz](https://github.com/beatdz)-কেও ধন্যবাদ। হ্যাঁ, এই প্রকল্পটি সেই অ্যাকাউন্টেরই। 😄
+
 ## আরও জানুন
 
 খোঁজার নিয়ম, সীমাবদ্ধতা, নিরাপত্তা, সোর্স কোড থেকে প্রোগ্রাম তৈরি এবং লাইসেন্সের তথ্য [ইংরেজি README](../../README.md#for-technical-users)-তে আছে। FileWisp যে কোনও কাজে বিনামূল্যে ব্যবহার করা যায়, MIT বা Unlicense লাইসেন্সের অধীনে।

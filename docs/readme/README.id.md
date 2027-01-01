@@ -102,6 +102,9 @@ berhubungan dengan voidtools.
 <!-- thanks -->
 **Terima kasih kepada [Everything](https://www.voidtools.com) dari voidtools** atas idenya dan atas produk yang sangat bagus. Everything sangat layak dicoba sebelum Anda memakai FileWisp. Jika ingin berdonasi, silakan [berdonasi ke voidtools](https://www.voidtools.com/donate/), bukan ke FileWisp.
 
+<!-- star -->
+Terima kasih juga kepada [beatdz](https://github.com/beatdz) atas bintang pertamanya. Ya, itu memang akun pemilik proyek ini. 😄
+
 ## Selengkapnya
 
 Sintaks pencarian, batasan, keamanan, cara membangun dari kode sumber, dan lisensi ada di

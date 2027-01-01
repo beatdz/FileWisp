@@ -98,6 +98,9 @@ FileWisp에는 Everything의 코드가 전혀 없고, voidtools와 아무 관계
 <!-- thanks -->
 **voidtools의 [Everything](https://www.voidtools.com)에 감사드립니다.** 아이디어를 주었을 뿐 아니라 제품 자체도 매우 훌륭합니다. FileWisp를 쓰기 전에 Everything을 먼저 써 볼 만한 가치가 충분합니다. 후원하고 싶다면 FileWisp 대신 [voidtools에 후원](https://www.voidtools.com/donate/)해 주세요.
 
+<!-- star -->
+그리고 첫 번째 별을 눌러 준 [beatdz](https://github.com/beatdz)에게도 감사드립니다. 네, 바로 이 프로젝트의 주인입니다. 😄
+
 ## 더 보기
 
 검색 문법, 한계, 보안, 소스에서 빌드하는 방법, 라이선스는 [영어 README](../../README.md#for-technical-users)에 있습니다.

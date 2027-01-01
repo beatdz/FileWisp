@@ -98,6 +98,9 @@ contains no code from Everything and has no connection with voidtools.
 <!-- thanks -->
 **Thank you to [Everything](https://www.voidtools.com) and voidtools** for the idea and for a very good product. It is well worth trying Everything before you use FileWisp. If you would like to donate, please [donate to voidtools](https://www.voidtools.com/donate/) instead of FileWisp.
 
+<!-- star -->
+And thank you to [beatdz](https://github.com/beatdz) for the very first star. Yes, that is the same account that owns this project. 😄
+
 ---
 
 # For technical users

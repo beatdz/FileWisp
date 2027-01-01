@@ -99,6 +99,9 @@ FileWisp không chứa đoạn code nào của Everything và không liên quan 
 <!-- thanks -->
 **Xin cảm ơn [Everything](https://www.voidtools.com) của voidtools** vì ý tưởng và vì một sản phẩm rất tốt. Everything rất đáng để bạn trải nghiệm trước khi dùng FileWisp. Nếu bạn muốn donate (ủng hộ tiền), hãy [donate cho voidtools](https://www.voidtools.com/donate/) thay vì cho FileWisp nhé.
 
+<!-- star -->
+Và cảm ơn [beatdz](https://github.com/beatdz) đã tặng ngôi sao đầu tiên. Vâng, chính là chủ dự án này tự tặng đấy. 😄
+
 ## Xem thêm
 
 Cú pháp tìm kiếm, các giới hạn, bảo mật, cách tự build từ mã nguồn và giấy phép có trong

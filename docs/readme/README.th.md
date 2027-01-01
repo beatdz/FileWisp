@@ -99,6 +99,9 @@ FileWisp เป็นผลงานที่สร้างโดย AI ผู�
 <!-- thanks -->
 **ขอขอบคุณ [Everything](https://www.voidtools.com) จาก voidtools** สำหรับแนวคิดและผลิตภัณฑ์ที่ดีมาก Everything คุ้มค่าที่จะลองใช้ก่อนใช้ FileWisp หากต้องการบริจาค โปรด[บริจาคให้ voidtools](https://www.voidtools.com/donate/) แทน FileWisp
 
+<!-- star -->
+และขอบคุณ [beatdz](https://github.com/beatdz) สำหรับดาวดวงแรก ใช่แล้ว นั่นคือบัญชีเจ้าของโปรเจกต์นี้เอง 😄
+
 ## เพิ่มเติม
 
 ไวยากรณ์การค้นหา ข้อจำกัด ความปลอดภัย วิธีสร้างจากซอร์สโค้ด และสัญญาอนุญาต อยู่ใน

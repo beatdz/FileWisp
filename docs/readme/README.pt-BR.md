@@ -100,6 +100,9 @@ faz. O FileWisp não contém código do Everything e não tem nenhuma ligação 
 <!-- thanks -->
 **Obrigado ao [Everything](https://www.voidtools.com), da voidtools,** pela ideia e por um produto muito bom. Vale muito a pena experimentar o Everything antes de usar o FileWisp. Se quiser fazer uma doação, [doe para a voidtools](https://www.voidtools.com/donate/) em vez do FileWisp.
 
+<!-- star -->
+E um agradecimento a [beatdz](https://github.com/beatdz) pela primeira estrela. Sim, é a própria conta dona deste projeto. 😄
+
 ## Mais informações
 
 A sintaxe de pesquisa, os limites, a segurança, a compilação a partir do código-fonte e a licença estão no

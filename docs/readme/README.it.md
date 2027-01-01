@@ -101,6 +101,9 @@ molte cose che FileWisp non sa fare. FileWisp non contiene codice di Everything 
 <!-- thanks -->
 **Grazie a [Everything](https://www.voidtools.com) di voidtools** per l’idea e per un prodotto molto valido. Vale davvero la pena provare Everything prima di usare FileWisp. Per fare una donazione, [donate a voidtools](https://www.voidtools.com/donate/) invece che a FileWisp.
 
+<!-- star -->
+E grazie a [beatdz](https://github.com/beatdz) per la primissima stella. Sì, è proprio l’account a cui appartiene questo progetto. 😄
+
 ## Altro
 
 La sintassi di ricerca, i limiti, la sicurezza, la compilazione dal codice sorgente e la licenza si trovano nel

@@ -97,6 +97,9 @@ FileWisp 是一款由 AI 制作的产品。用户 [beatdz](https://github.com/be
 <!-- thanks -->
 **感谢 voidtools 的 [Everything](https://www.voidtools.com)** 带来的灵感，它也是一款非常出色的产品。在使用 FileWisp 之前，很值得先体验一下 Everything。如果你想捐款，请[捐给 voidtools](https://www.voidtools.com/donate/)，而不是 FileWisp。
 
+<!-- star -->
+还要感谢 [beatdz](https://github.com/beatdz) 点亮了第一颗星。没错，就是本项目的主人自己点的。😄
+
 ## 更多
 
 搜索语法、限制、安全、从源代码构建以及许可证，请看[英文 README](../../README.md#for-technical-users)。

@@ -93,6 +93,9 @@ FileWisp, yapay zekâ tarafından yapılmış bir üründür. Fikir bir kullanı
 <!-- thanks -->
 **voidtools’un [Everything](https://www.voidtools.com) programına teşekkürler:** hem fikir için hem de çok iyi bir ürün olduğu için. FileWisp’i kullanmadan önce Everything’i denemeye kesinlikle değer. Bağış yapmak isterseniz lütfen FileWisp yerine [voidtools’a bağış yapın](https://www.voidtools.com/donate/).
 
+<!-- star -->
+İlk yıldız için [beatdz](https://github.com/beatdz) hesabına da teşekkürler. Evet, bu projenin sahibi olan hesabın ta kendisi. 😄
+
 ## Daha fazlası
 
 Arama yazım kuralları, sınırlar, güvenlik, kaynak koddan derleme ve lisans bilgileri [İngilizce README](../../README.md#for-technical-users) dosyasındadır. FileWisp, MIT ya da Unlicense lisansıyla her türlü kullanım için ücretsizdir.

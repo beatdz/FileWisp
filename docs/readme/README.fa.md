@@ -93,6 +93,9 @@
 <!-- thanks -->
 **سپاس از [Everything](https://www.voidtools.com) ساختهٔ voidtools** برای ایده و برای محصولی بسیار خوب. Everything واقعاً ارزش دارد که پیش از استفاده از FileWisp امتحانش کنید. اگر می‌خواهید کمک مالی کنید، لطفاً به‌جای FileWisp [به voidtools کمک کنید](https://www.voidtools.com/donate/).
 
+<!-- star -->
+و سپاس از [beatdz](https://github.com/beatdz) برای نخستین ستاره. بله، همان حسابی که صاحب این پروژه است. 😄
+
 ## بیشتر بدانید
 
 شیوه نوشتن عبارت‌های جستجو، محدودیت‌ها، امنیت، ساختن برنامه از کد منبع و مجوز، همه در [README انگلیسی](../../README.md#for-technical-users) آمده است. استفاده از FileWisp برای هر کاری آزاد و رایگان است، با مجوز MIT یا Unlicense.

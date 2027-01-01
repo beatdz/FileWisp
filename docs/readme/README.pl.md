@@ -93,6 +93,9 @@ FileWisp to produkt stworzony przez sztuczną inteligencję. Pomysł należy do 
 <!-- thanks -->
 **Dziękujemy [Everything](https://www.voidtools.com) od voidtools** za pomysł i za bardzo dobry produkt. Naprawdę warto wypróbować Everything, zanim zaczniesz używać FileWisp. Aby przekazać darowiznę, [wesprzyj voidtools](https://www.voidtools.com/donate/) zamiast FileWisp.
 
+<!-- star -->
+Dziękujemy też [beatdz](https://github.com/beatdz) za pierwszą gwiazdkę. Tak, to samo konto, do którego należy ten projekt. 😄
+
 ## Więcej informacji
 
 Składnia wyszukiwania, ograniczenia, bezpieczeństwo, budowanie ze źródeł i licencja są opisane w [angielskim pliku README](../../README.md#for-technical-users). Z FileWisp można korzystać za darmo w dowolnym celu, na licencji MIT lub Unlicense.

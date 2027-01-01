@@ -101,6 +101,9 @@ FileWisp nicht kann. FileWisp enthält keinen Code von Everything und hat nichts
 <!-- thanks -->
 **Danke an [Everything](https://www.voidtools.com) von voidtools** für die Idee und für ein sehr gutes Produkt. Es lohnt sich sehr, Everything auszuprobieren, bevor Sie FileWisp verwenden. Wenn Sie spenden möchten, [spenden Sie bitte an voidtools](https://www.voidtools.com/donate/) statt an FileWisp.
 
+<!-- star -->
+Und danke an [beatdz](https://github.com/beatdz) für den allerersten Stern. Ja, das ist genau das Konto, dem dieses Projekt gehört. 😄
+
 ## Mehr
 
 Suchsyntax, Grenzen, Sicherheit, das Kompilieren aus dem Quellcode und die Lizenz finden Sie in der

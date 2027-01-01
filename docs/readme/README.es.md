@@ -101,6 +101,9 @@ FileWisp no puede. FileWisp no contiene código de Everything ni tiene ninguna r
 <!-- thanks -->
 **Gracias a [Everything](https://www.voidtools.com), de voidtools,** por la idea y por un producto muy bueno. Vale mucho la pena probar Everything antes de usar FileWisp. Si quiere donar, [done a voidtools](https://www.voidtools.com/donate/) en lugar de a FileWisp.
 
+<!-- star -->
+Y gracias a [beatdz](https://github.com/beatdz) por la primera estrella. Sí, es la misma cuenta a la que pertenece este proyecto. 😄
+
 ## Más información
 
 La sintaxis de búsqueda, los límites, la seguridad, la compilación a partir del código fuente y la licencia están en el
