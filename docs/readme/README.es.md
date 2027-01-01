@@ -77,13 +77,15 @@ una persona haya revisado cada línea de código, ni que hablantes nativos hayan
 correcciones son bienvenidas.
 
 <!-- facts -->
+**Hasta esta página de GitHub y este README los escribió la IA.** Así describe beatdz la parte humana del trabajo: “ngồi chơi xơi nước”, una expresión vietnamita que significa sentarse a beber algo mientras otro hace el trabajo.
+
 <table>
 <tr><td>Modelo de IA</td><td>Claude Opus 5.6. Agentes auxiliares con Claude Sonnet 5.6 hicieron la mayor parte de las traducciones</td></tr>
 <tr><td>Nivel de esfuerzo (effort)</td><td><code>xhigh</code>, en todo el trabajo</td></tr>
 <tr><td>Inicio</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
-<tr><td>Fin (versión 0.0.1)</td><td>2027-01-02 01:49 (UTC+7)</td></tr>
-<tr><td>Tiempo empleado</td><td>unas 2 h 32 min, desde la primera petición hasta esta versión</td></tr>
-<tr><td>Coste</td><td>unos 88 USD de uso de IA a los precios públicos de la API de Anthropic, calculados a partir del registro de la sesión. Es una estimación, no una factura</td></tr>
+<tr><td>Fin (versión 0.0.1)</td><td>2027-01-02 01:51 (UTC+7)</td></tr>
+<tr><td>Tiempo empleado</td><td>unas 2 h 33 min, desde la primera petición hasta esta versión</td></tr>
+<tr><td>Coste</td><td>unos 89 USD de uso de IA a los precios públicos de la API de Anthropic, calculados a partir del registro de la sesión. Es una estimación, no una factura</td></tr>
 </table>
 <!-- /facts -->
 

@@ -74,13 +74,15 @@ FileWisp는 AI가 만든 제품입니다. 사용자 [beatdz](https://github.com/
 검토했다고 생각하지 마세요. 잘못된 점을 알려 주시면 감사하겠습니다.
 
 <!-- facts -->
+**이 GitHub 페이지와 이 README도 AI가 썼습니다.** 사람이 한 일을 beatdz는 “ngồi chơi xơi nước”라고 표현했습니다. 일은 남에게 맡기고 편히 앉아 물이나 마신다는 뜻의 베트남어 표현입니다.
+
 <table>
 <tr><td>AI 모델</td><td>Claude Opus 5.6. 번역은 대부분 Claude Sonnet 5.6을 사용하는 보조 에이전트가 맡음</td></tr>
 <tr><td>Effort 설정</td><td><code>xhigh</code>, 모든 작업에 적용</td></tr>
 <tr><td>시작</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
-<tr><td>완료(버전 0.0.1)</td><td>2027-01-02 01:49 (UTC+7)</td></tr>
-<tr><td>걸린 시간</td><td>약 2시간 32분(첫 요청부터 이 릴리스까지)</td></tr>
-<tr><td>비용</td><td>AI 사용량 약 88달러. 세션 기록을 바탕으로 Anthropic의 공개 API 가격으로 환산한 추정치이며 청구 금액이 아닙니다</td></tr>
+<tr><td>완료(버전 0.0.1)</td><td>2027-01-02 01:51 (UTC+7)</td></tr>
+<tr><td>걸린 시간</td><td>약 2시간 33분(첫 요청부터 이 릴리스까지)</td></tr>
+<tr><td>비용</td><td>AI 사용량 약 89달러. 세션 기록을 바탕으로 Anthropic의 공개 API 가격으로 환산한 추정치이며 청구 금액이 아닙니다</td></tr>
 </table>
 <!-- /facts -->
 

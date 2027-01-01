@@ -77,13 +77,15 @@ beatdz hat das Programm ausprobiert und die Richtung vorgegeben. Gehen Sie nicht
 Codezeile geprüft hat oder dass Muttersprachler die Übersetzungen geprüft haben. Korrekturen sind willkommen.
 
 <!-- facts -->
+**Sogar diese GitHub-Seite und dieses README hat die KI geschrieben.** Den menschlichen Teil der Arbeit beschreibt beatdz so: “ngồi chơi xơi nước”. Das ist Vietnamesisch und heißt so viel wie gemütlich dasitzen und etwas trinken, während jemand anderes die Arbeit macht.
+
 <table>
 <tr><td>KI-Modell</td><td>Claude Opus 5.6. Den größten Teil der Übersetzungen haben Hilfsagenten mit Claude Sonnet 5.6 gemacht</td></tr>
 <tr><td>Effort-Einstellung</td><td><code>xhigh</code>, für die gesamte Arbeit</td></tr>
 <tr><td>Beginn</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
-<tr><td>Ende (Version 0.0.1)</td><td>2027-01-02 01:49 (UTC+7)</td></tr>
-<tr><td>Zeitaufwand</td><td>etwa 2 Std. 32 Min., von der ersten Anfrage bis zu dieser Version</td></tr>
-<tr><td>Kosten</td><td>etwa 88 US-Dollar KI-Nutzung zu den öffentlichen API-Preisen von Anthropic, berechnet aus dem Sitzungsprotokoll. Das ist eine Schätzung, keine Rechnung</td></tr>
+<tr><td>Ende (Version 0.0.1)</td><td>2027-01-02 01:51 (UTC+7)</td></tr>
+<tr><td>Zeitaufwand</td><td>etwa 2 Std. 33 Min., von der ersten Anfrage bis zu dieser Version</td></tr>
+<tr><td>Kosten</td><td>etwa 89 US-Dollar KI-Nutzung zu den öffentlichen API-Preisen von Anthropic, berechnet aus dem Sitzungsprotokoll. Das ist eine Schätzung, keine Rechnung</td></tr>
 </table>
 <!-- /facts -->
 
