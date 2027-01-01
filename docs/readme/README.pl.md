@@ -78,9 +78,9 @@ FileWisp to produkt stworzony przez sztuczną inteligencję. Pomysł należy do 
 <tr><td>Model AI</td><td>Claude Opus 5.6. Większość tłumaczeń wykonali pomocniczy agenci korzystający z Claude Sonnet 5.6</td></tr>
 <tr><td>Ustawienie effort</td><td><code>xhigh</code>, dla całej pracy</td></tr>
 <tr><td>Początek</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
-<tr><td>Koniec (wersja 0.0.1)</td><td>2027-01-02 01:53 (UTC+7)</td></tr>
-<tr><td>Czas pracy</td><td>około 2 godz. 36 min, od pierwszego polecenia do tego wydania</td></tr>
-<tr><td>Koszt</td><td>około 90 USD za użycie AI według publicznych cen API firmy Anthropic, obliczone na podstawie dziennika sesji. To szacunek, a nie rachunek</td></tr>
+<tr><td>Koniec (wersja 0.0.1)</td><td>2027-01-02 01:55 (UTC+7)</td></tr>
+<tr><td>Czas pracy</td><td>około 2 godz. 37 min, od pierwszego polecenia do tego wydania</td></tr>
+<tr><td>Koszt</td><td>około 91 USD za użycie AI według publicznych cen API firmy Anthropic, obliczone na podstawie dziennika sesji. To szacunek, a nie rachunek</td></tr>
 </table>
 <!-- /facts -->
 

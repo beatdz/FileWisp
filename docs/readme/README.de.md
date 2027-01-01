@@ -83,9 +83,9 @@ Codezeile geprüft hat oder dass Muttersprachler die Übersetzungen geprüft hab
 <tr><td>KI-Modell</td><td>Claude Opus 5.6. Den größten Teil der Übersetzungen haben Hilfsagenten mit Claude Sonnet 5.6 gemacht</td></tr>
 <tr><td>Effort-Einstellung</td><td><code>xhigh</code>, für die gesamte Arbeit</td></tr>
 <tr><td>Beginn</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
-<tr><td>Ende (Version 0.0.1)</td><td>2027-01-02 01:53 (UTC+7)</td></tr>
-<tr><td>Zeitaufwand</td><td>etwa 2 Std. 36 Min., von der ersten Anfrage bis zu dieser Version</td></tr>
-<tr><td>Kosten</td><td>etwa 90 US-Dollar KI-Nutzung zu den öffentlichen API-Preisen von Anthropic, berechnet aus dem Sitzungsprotokoll. Das ist eine Schätzung, keine Rechnung</td></tr>
+<tr><td>Ende (Version 0.0.1)</td><td>2027-01-02 01:55 (UTC+7)</td></tr>
+<tr><td>Zeitaufwand</td><td>etwa 2 Std. 37 Min., von der ersten Anfrage bis zu dieser Version</td></tr>
+<tr><td>Kosten</td><td>etwa 91 US-Dollar KI-Nutzung zu den öffentlichen API-Preisen von Anthropic, berechnet aus dem Sitzungsprotokoll. Das ist eine Schätzung, keine Rechnung</td></tr>
 </table>
 <!-- /facts -->
 

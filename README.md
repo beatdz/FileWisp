@@ -80,9 +80,9 @@ line of code, or that native speakers have checked the translations. Corrections
 <tr><td>AI model</td><td>Claude Opus 5.6. Helpers running Claude Sonnet 5.6 did most of the translating</td></tr>
 <tr><td>Effort setting</td><td><code>xhigh</code>, for all of the work</td></tr>
 <tr><td>Started</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
-<tr><td>Finished (version 0.0.1)</td><td>2027-01-02 01:53 (UTC+7)</td></tr>
-<tr><td>Time spent</td><td>about 2 h 36 min, from the first request to this release</td></tr>
-<tr><td>Cost</td><td>about US$90 of AI usage at Anthropic’s public API prices, worked out from the session log. It is an estimate, not a bill</td></tr>
+<tr><td>Finished (version 0.0.1)</td><td>2027-01-02 01:55 (UTC+7)</td></tr>
+<tr><td>Time spent</td><td>about 2 h 37 min, from the first request to this release</td></tr>
+<tr><td>Cost</td><td>about US$91 of AI usage at Anthropic’s public API prices, worked out from the session log. It is an estimate, not a bill</td></tr>
 </table>
 <!-- /facts -->
 

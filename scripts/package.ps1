@@ -38,15 +38,19 @@ foreach ($b in $builds) {
 }
 
 # Only remove what this script makes.
-if (Test-Path $dist) { Remove-Item "$dist\FileWisp-*.zip", "$dist\SHA256SUMS.txt", "$dist\RELEASE_NOTES.md" -ErrorAction SilentlyContinue }
+if (Test-Path $dist) { Remove-Item "$dist\FileWisp-*.zip", "$dist\FileWisp-*.exe", "$dist\SHA256SUMS.txt", "$dist\RELEASE_NOTES.md" -ErrorAction SilentlyContinue }
 New-Item -ItemType Directory -Force $dist | Out-Null
 
 $docs = 'README.md', 'LICENSE', 'LICENSE-MIT', 'UNLICENSE', 'THIRD-PARTY.md' | ForEach-Object { Join-Path $root $_ }
 $sums = ''
 foreach ($b in $builds) {
-    $zip = Join-Path $dist "FileWisp-$version-windows-$($b.Name).zip"
-    Compress-Archive -Path (@(Join-Path $root "target\$($b.Triple)\release\FileWisp.exe") + $docs) -DestinationPath $zip
-    $sums += (Get-FileHash $zip -Algorithm SHA256).Hash.ToLower() + '  ' + (Split-Path $zip -Leaf) + "`n"
+    $exe = Join-Path $root "target\$($b.Triple)\release\FileWisp.exe"
+    $name = Join-Path $dist "FileWisp-$version-windows-$($b.Name)"
+    Copy-Item $exe "$name.exe"
+    Compress-Archive -Path (@($exe) + $docs) -DestinationPath "$name.zip"
+    foreach ($f in "$name.exe", "$name.zip") {
+        $sums += (Get-FileHash $f -Algorithm SHA256).Hash.ToLower() + '  ' + (Split-Path $f -Leaf) + "`n"
+    }
 }
 [IO.File]::WriteAllText("$dist\SHA256SUMS.txt", $sums, $utf8)
 

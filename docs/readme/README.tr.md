@@ -78,9 +78,9 @@ FileWisp, yapay zekâ tarafından yapılmış bir üründür. Fikir bir kullanı
 <tr><td>Yapay zekâ modeli</td><td>Claude Opus 5.6. Çevirilerin çoğunu Claude Sonnet 5.6 kullanan yardımcı ajanlar yaptı</td></tr>
 <tr><td>Effort ayarı</td><td><code>xhigh</code>, işin tamamında</td></tr>
 <tr><td>Başlangıç</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
-<tr><td>Bitiş (sürüm 0.0.1)</td><td>2027-01-02 01:53 (UTC+7)</td></tr>
-<tr><td>Harcanan süre</td><td>ilk istekten bu sürüme kadar yaklaşık 2 sa 36 dk</td></tr>
-<tr><td>Maliyet</td><td>oturum kaydından, Anthropic’in herkese açık API fiyatlarıyla hesaplanan yaklaşık 90 ABD doları yapay zekâ kullanımı. Bu bir tahmindir, fatura değildir</td></tr>
+<tr><td>Bitiş (sürüm 0.0.1)</td><td>2027-01-02 01:55 (UTC+7)</td></tr>
+<tr><td>Harcanan süre</td><td>ilk istekten bu sürüme kadar yaklaşık 2 sa 37 dk</td></tr>
+<tr><td>Maliyet</td><td>oturum kaydından, Anthropic’in herkese açık API fiyatlarıyla hesaplanan yaklaşık 91 ABD doları yapay zekâ kullanımı. Bu bir tahmindir, fatura değildir</td></tr>
 </table>
 <!-- /facts -->
 

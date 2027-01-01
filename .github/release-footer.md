@@ -3,11 +3,11 @@
 **The exe files are not code signed.** Windows SmartScreen and some antivirus programs may warn about them or block
 them. Check your file before you run it:
 
-- `Get-FileHash .\FileWisp-*.zip` in PowerShell must give the value listed in `SHA256SUMS.txt`.
-- `gh attestation verify <file>.zip -R beatdz/FileWisp` checks that GitHub Actions built the zip from this source code.
+- `Get-FileHash .\FileWisp-*` in PowerShell must give the value listed in `SHA256SUMS.txt`.
+- `gh attestation verify <file> -R beatdz/FileWisp` checks that GitHub Actions built the file from this source code.
 
 Use `windows-x64` on almost every PC, `windows-x86` on 32-bit Windows, and `windows-arm64` on a PC with an ARM chip such
-as Snapdragon.
+as Snapdragon. The `.exe` runs as it is. The `.zip` holds the same program together with the README and the licences.
 
 **Made by AI.** A user, beatdz, had the idea and told the AI what to build. Claude Opus 5.6, an AI by Anthropic, wrote the
 code, tests and documents at `xhigh` effort, and helpers running Claude Sonnet 5.6 did most of the translating. Dates,

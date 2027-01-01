@@ -81,9 +81,9 @@ kiểm tra từng dòng code, hay người bản xứ đã kiểm tra các bản
 <tr><td>Mô hình AI</td><td>Claude Opus 5.6. Phần lớn việc dịch do các trợ lý phụ chạy Claude Sonnet 5.6 làm</td></tr>
 <tr><td>Mức effort</td><td><code>xhigh</code>, cho toàn bộ công việc</td></tr>
 <tr><td>Bắt đầu</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
-<tr><td>Kết thúc (bản 0.0.1)</td><td>2027-01-02 01:53 (UTC+7)</td></tr>
-<tr><td>Thời gian làm</td><td>khoảng 2 giờ 36 phút, từ yêu cầu đầu tiên đến bản phát hành này</td></tr>
-<tr><td>Chi phí</td><td>khoảng 90 USD tiền dùng AI, quy đổi theo giá API công khai của Anthropic từ nhật ký phiên làm việc. Đây là ước tính, không phải hoá đơn</td></tr>
+<tr><td>Kết thúc (bản 0.0.1)</td><td>2027-01-02 01:55 (UTC+7)</td></tr>
+<tr><td>Thời gian làm</td><td>khoảng 2 giờ 37 phút, từ yêu cầu đầu tiên đến bản phát hành này</td></tr>
+<tr><td>Chi phí</td><td>khoảng 91 USD tiền dùng AI, quy đổi theo giá API công khai của Anthropic từ nhật ký phiên làm việc. Đây là ước tính, không phải hoá đơn</td></tr>
 </table>
 <!-- /facts -->
 

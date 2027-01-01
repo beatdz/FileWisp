@@ -83,9 +83,9 @@ dari Anda sangat diterima.
 <tr><td>Model AI</td><td>Claude Opus 5.6. Sebagian besar terjemahan dikerjakan agen pembantu dengan Claude Sonnet 5.6</td></tr>
 <tr><td>Setelan effort</td><td><code>xhigh</code>, untuk seluruh pekerjaan</td></tr>
 <tr><td>Mulai</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
-<tr><td>Selesai (versi 0.0.1)</td><td>2027-01-02 01:53 (UTC+7)</td></tr>
-<tr><td>Waktu pengerjaan</td><td>sekitar 2 jam 36 menit, dari permintaan pertama sampai rilis ini</td></tr>
-<tr><td>Biaya</td><td>sekitar 90 dolar AS pemakaian AI menurut harga API publik Anthropic, dihitung dari log sesi. Ini perkiraan, bukan tagihan</td></tr>
+<tr><td>Selesai (versi 0.0.1)</td><td>2027-01-02 01:55 (UTC+7)</td></tr>
+<tr><td>Waktu pengerjaan</td><td>sekitar 2 jam 37 menit, dari permintaan pertama sampai rilis ini</td></tr>
+<tr><td>Biaya</td><td>sekitar 91 dolar AS pemakaian AI menurut harga API publik Anthropic, dihitung dari log sesi. Ini perkiraan, bukan tagihan</td></tr>
 </table>
 <!-- /facts -->
 

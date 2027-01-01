@@ -83,9 +83,9 @@ correcciones son bienvenidas.
 <tr><td>Modelo de IA</td><td>Claude Opus 5.6. Agentes auxiliares con Claude Sonnet 5.6 hicieron la mayor parte de las traducciones</td></tr>
 <tr><td>Nivel de esfuerzo (effort)</td><td><code>xhigh</code>, en todo el trabajo</td></tr>
 <tr><td>Inicio</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
-<tr><td>Fin (versión 0.0.1)</td><td>2027-01-02 01:53 (UTC+7)</td></tr>
-<tr><td>Tiempo empleado</td><td>unas 2 h 36 min, desde la primera petición hasta esta versión</td></tr>
-<tr><td>Coste</td><td>unos 90 USD de uso de IA a los precios públicos de la API de Anthropic, calculados a partir del registro de la sesión. Es una estimación, no una factura</td></tr>
+<tr><td>Fin (versión 0.0.1)</td><td>2027-01-02 01:55 (UTC+7)</td></tr>
+<tr><td>Tiempo empleado</td><td>unas 2 h 37 min, desde la primera petición hasta esta versión</td></tr>
+<tr><td>Coste</td><td>unos 91 USD de uso de IA a los precios públicos de la API de Anthropic, calculados a partir del registro de la sesión. Es una estimación, no una factura</td></tr>
 </table>
 <!-- /facts -->
 

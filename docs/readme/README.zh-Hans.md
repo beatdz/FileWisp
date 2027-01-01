@@ -79,9 +79,9 @@ FileWisp 是一款由 AI 制作的产品。用户 [beatdz](https://github.com/be
 <tr><td>AI 模型</td><td>Claude Opus 5.6。大部分翻译由运行 Claude Sonnet 5.6 的辅助代理完成</td></tr>
 <tr><td>Effort 设置</td><td><code>xhigh</code>，全部工作均使用此设置</td></tr>
 <tr><td>开始</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
-<tr><td>完成（0.0.1 版）</td><td>2027-01-02 01:53 (UTC+7)</td></tr>
-<tr><td>用时</td><td>约 2 小时 36 分钟，从第一个要求到本次发布</td></tr>
-<tr><td>费用</td><td>约 90 美元的 AI 用量，根据会话日志按 Anthropic 公开的 API 价格折算。这是估算，不是账单</td></tr>
+<tr><td>完成（0.0.1 版）</td><td>2027-01-02 01:55 (UTC+7)</td></tr>
+<tr><td>用时</td><td>约 2 小时 37 分钟，从第一个要求到本次发布</td></tr>
+<tr><td>费用</td><td>约 91 美元的 AI 用量，根据会话日志按 Anthropic 公开的 API 价格折算。这是估算，不是账单</td></tr>
 </table>
 <!-- /facts -->
 
