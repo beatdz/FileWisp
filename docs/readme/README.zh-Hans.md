@@ -1,10 +1,8 @@
-<img src="../icon.png" width="96" align="left" alt="">
+<p align="center"><img src="../icon.png" width="96" alt=""></p>
 
-# FileWisp
+<h1 align="center">FileWisp</h1>
 
-**输入文件名，立刻找到电脑里的任何文件。** 免费、小巧、没有广告、不联网。适用于 Windows 10 和 11。
-
-<br clear="left">
+<p align="center"><b>输入文件名，立刻找到电脑里的任何文件。</b> 免费、小巧、没有广告、不联网。适用于 Windows 10 和 11。</p>
 
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·

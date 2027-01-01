@@ -1,10 +1,8 @@
-<img src="../icon.png" width="96" align="left" alt="">
+<p align="center"><img src="../icon.png" width="96" alt=""></p>
 
-# FileWisp
+<h1 align="center">FileWisp</h1>
 
-**Znajdź każdy plik na komputerze, gdy tylko zaczniesz wpisywać jego nazwę.** Mały, darmowy program bez reklam i bez internetu. Dla Windows 10 i 11.
-
-<br clear="left">
+<p align="center"><b>Znajdź każdy plik na komputerze, gdy tylko zaczniesz wpisywać jego nazwę.</b> Mały, darmowy program bez reklam i bez internetu. Dla Windows 10 i 11.</p>
 
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·

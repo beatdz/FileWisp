@@ -1,10 +1,8 @@
-<img src="../icon.png" width="96" align="left" alt="">
+<p align="center"><img src="../icon.png" width="96" alt=""></p>
 
-# FileWisp
+<h1 align="center">FileWisp</h1>
 
-**Знаходьте будь-який файл на комп’ютері, щойно починаєте вводити його ім’я.** Маленька безкоштовна програма без реклами та без інтернету. Для Windows 10 і 11.
-
-<br clear="left">
+<p align="center"><b>Знаходьте будь-який файл на комп’ютері, щойно починаєте вводити його ім’я.</b> Маленька безкоштовна програма без реклами та без інтернету. Для Windows 10 і 11.</p>
 
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·

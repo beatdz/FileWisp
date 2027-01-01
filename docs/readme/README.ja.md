@@ -1,10 +1,8 @@
-<img src="../icon.png" width="96" align="left" alt="">
+<p align="center"><img src="../icon.png" width="96" alt=""></p>
 
-# FileWisp
+<h1 align="center">FileWisp</h1>
 
-**名前を入力した瞬間に、PC の中のファイルが見つかります。** 無料で軽く、広告もインターネット接続もありません。Windows 10 と 11 に対応しています。
-
-<br clear="left">
+<p align="center"><b>名前を入力した瞬間に、PC の中のファイルが見つかります。</b> 無料で軽く、広告もインターネット接続もありません。Windows 10 と 11 に対応しています。</p>
 
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·

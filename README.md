@@ -1,10 +1,8 @@
-<img src="docs/icon.png" width="96" align="left" alt="">
+<p align="center"><img src="docs/icon.png" width="96" alt=""></p>
 
-# FileWisp
+<h1 align="center">FileWisp</h1>
 
-**Find any file on your PC the moment you type its name.** Free, small, no ads, no internet. For Windows 10 and 11.
-
-<br clear="left">
+<p align="center"><b>Find any file on your PC the moment you type its name.</b> Free, small, no ads, no internet. For Windows 10 and 11.</p>
 
 [Tiếng Việt](docs/readme/README.vi.md) ·
 [简体中文](docs/readme/README.zh-Hans.md) ·

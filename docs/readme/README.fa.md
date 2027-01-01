@@ -1,12 +1,10 @@
 <div dir="rtl">
 
-<img src="../icon.png" width="96" align="left" alt="">
+<p align="center"><img src="../icon.png" width="96" alt=""></p>
 
-# FileWisp
+<h1 align="center">FileWisp</h1>
 
-**هر فایلی را روی رایانه‌تان همان لحظه که نامش را می‌نویسید پیدا کنید.** رایگان و کم‌حجم، بدون تبلیغات و بدون اینترنت. برای Windows 10 و 11.
-
-<br clear="left">
+<p align="center"><b>هر فایلی را روی رایانه‌تان همان لحظه که نامش را می‌نویسید پیدا کنید.</b> رایگان و کم‌حجم، بدون تبلیغات و بدون اینترنت. برای Windows 10 و 11.</p>
 
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·

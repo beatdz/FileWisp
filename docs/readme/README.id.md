@@ -1,10 +1,8 @@
-<img src="../icon.png" width="96" align="left" alt="">
+<p align="center"><img src="../icon.png" width="96" alt=""></p>
 
-# FileWisp
+<h1 align="center">FileWisp</h1>
 
-**Temukan file apa pun di PC begitu Anda mengetik namanya.** Gratis, kecil, tanpa iklan, tanpa internet. Untuk Windows 10 dan 11.
-
-<br clear="left">
+<p align="center"><b>Temukan file apa pun di PC begitu Anda mengetik namanya.</b> Gratis, kecil, tanpa iklan, tanpa internet. Untuk Windows 10 dan 11.</p>
 
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·

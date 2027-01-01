@@ -1,10 +1,8 @@
-<img src="../icon.png" width="96" align="left" alt="">
+<p align="center"><img src="../icon.png" width="96" alt=""></p>
 
-# FileWisp
+<h1 align="center">FileWisp</h1>
 
-**Bilgisayarınızdaki herhangi bir dosyayı, adını yazar yazmaz bulun.** Ücretsiz, küçük, reklamsız, internetsiz. Windows 10 ve 11 için.
-
-<br clear="left">
+<p align="center"><b>Bilgisayarınızdaki herhangi bir dosyayı, adını yazar yazmaz bulun.</b> Ücretsiz, küçük, reklamsız, internetsiz. Windows 10 ve 11 için.</p>
 
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·

@@ -1,10 +1,8 @@
-<img src="../icon.png" width="96" align="left" alt="">
+<p align="center"><img src="../icon.png" width="96" alt=""></p>
 
-# FileWisp
+<h1 align="center">FileWisp</h1>
 
-**Gõ tên là thấy ngay file trên máy.** Miễn phí, gọn nhẹ, không quảng cáo, không dùng mạng. Dành cho Windows 10 và 11.
-
-<br clear="left">
+<p align="center"><b>Gõ tên là thấy ngay file trên máy.</b> Miễn phí, gọn nhẹ, không quảng cáo, không dùng mạng. Dành cho Windows 10 và 11.</p>
 
 [English](../../README.md) ·
 **Tiếng Việt** ·

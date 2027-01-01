@@ -69,5 +69,5 @@ Explorer does.
 
 ## Checking a download
 
-The exe files are not code signed. See [Download](README.md#download) for how to check a file, and
+The exe files are not code signed. See [Download](README.md#check-the-file) for how to check a file, and
 [docs/SIGNING.md](docs/SIGNING.md) for why it is not signed yet.

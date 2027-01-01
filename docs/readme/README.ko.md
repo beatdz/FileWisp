@@ -1,10 +1,8 @@
-<img src="../icon.png" width="96" align="left" alt="">
+<p align="center"><img src="../icon.png" width="96" alt=""></p>
 
-# FileWisp
+<h1 align="center">FileWisp</h1>
 
-**이름을 입력하는 순간 PC의 어떤 파일이든 찾아 줍니다.** 무료이고 가벼우며, 광고가 없고 인터넷을 쓰지 않습니다. Windows 10 및 11용입니다.
-
-<br clear="left">
+<p align="center"><b>이름을 입력하는 순간 PC의 어떤 파일이든 찾아 줍니다.</b> 무료이고 가벼우며, 광고가 없고 인터넷을 쓰지 않습니다. Windows 10 및 11용입니다.</p>
 
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·

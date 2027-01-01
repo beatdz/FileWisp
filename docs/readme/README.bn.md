@@ -1,10 +1,8 @@
-<img src="../icon.png" width="96" align="left" alt="">
+<p align="center"><img src="../icon.png" width="96" alt=""></p>
 
-# FileWisp
+<h1 align="center">FileWisp</h1>
 
-**নাম টাইপ করামাত্র আপনার PC-র যে কোনও ফাইল খুঁজে নিন।** বিনামূল্যের, ছোট, কোনও বিজ্ঞাপন নেই, ইন্টারনেট লাগে না। Windows 10 ও 11-এর জন্য।
-
-<br clear="left">
+<p align="center"><b>নাম টাইপ করামাত্র আপনার PC-র যে কোনও ফাইল খুঁজে নিন।</b> বিনামূল্যের, ছোট, কোনও বিজ্ঞাপন নেই, ইন্টারনেট লাগে না। Windows 10 ও 11-এর জন্য।</p>
 
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·

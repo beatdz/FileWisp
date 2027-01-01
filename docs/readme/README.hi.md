@@ -1,10 +1,8 @@
-<img src="../icon.png" width="96" align="left" alt="">
+<p align="center"><img src="../icon.png" width="96" alt=""></p>
 
-# FileWisp
+<h1 align="center">FileWisp</h1>
 
-**नाम टाइप करते ही अपने PC की कोई भी फ़ाइल खोजें।** मुफ़्त, छोटा, न विज्ञापन, न इंटरनेट। Windows 10 और 11 के लिए।
-
-<br clear="left">
+<p align="center"><b>नाम टाइप करते ही अपने PC की कोई भी फ़ाइल खोजें।</b> मुफ़्त, छोटा, न विज्ञापन, न इंटरनेट। Windows 10 और 11 के लिए।</p>
 
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
