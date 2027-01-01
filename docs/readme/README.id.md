@@ -6,6 +6,10 @@
 
 <p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
 
+<!-- status -->
+> [!IMPORTANT]
+> **Versi awal: masih banyak bug.** Perbaikan sedang dikerjakan. Yang sudah diketahui: di Windows 10, ada garis terang tipis dan bayangan yang tidak rata di sudut bulat jendela.
+
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
 [简体中文](README.zh-Hans.md) ·

@@ -6,6 +6,10 @@
 
 <p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
 
+<!-- status -->
+> [!IMPORTANT]
+> **शुरुआती संस्करण: इसमें अभी कई गड़बड़ियाँ हैं।** सुधार जारी है। अब तक ज्ञात: Windows 10 पर विंडो के गोल कोनों पर पतली हल्की रेखा और असमान छाया दिखती है।
+
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
 [简体中文](README.zh-Hans.md) ·

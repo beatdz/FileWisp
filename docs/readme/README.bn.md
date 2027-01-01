@@ -6,6 +6,10 @@
 
 <p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
 
+<!-- status -->
+> [!IMPORTANT]
+> **প্রাথমিক সংস্করণ: এখনও অনেক ত্রুটি আছে।** ঠিক করার কাজ চলছে। এখন পর্যন্ত জানা ত্রুটি: Windows 10-এ উইন্ডোর গোল কোণে সরু হালকা রেখা ও অসমান ছায়া দেখা যায়।
+
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
 [简体中文](README.zh-Hans.md) ·

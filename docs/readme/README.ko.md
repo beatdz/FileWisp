@@ -6,6 +6,10 @@
 
 <p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
 
+<!-- status -->
+> [!IMPORTANT]
+> **초기 버전이라 아직 버그가 많습니다.** 계속 고치는 중입니다. 지금까지 알려진 문제: Windows 10에서 창의 둥근 모서리에 얇고 밝은 선이 보이고 그림자가 고르지 않습니다.
+
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
 [简体中文](README.zh-Hans.md) ·

@@ -6,6 +6,10 @@
 
 <p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
 
+<!-- status -->
+> [!IMPORTANT]
+> **Bản đầu tiên, còn nhiều lỗi.** Đang sửa tiếp. Lỗi đã biết: trên Windows 10, góc bo của cửa sổ có vạch sáng mảnh và bóng đổ không đều.
+
 [English](../../README.md) ·
 **Tiếng Việt** ·
 [简体中文](README.zh-Hans.md) ·

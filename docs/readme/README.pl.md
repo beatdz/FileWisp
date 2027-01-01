@@ -6,6 +6,10 @@
 
 <p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
 
+<!-- status -->
+> [!IMPORTANT]
+> **Wczesna wersja: ma jeszcze wiele błędów.** Poprawki są w przygotowaniu. Znane do tej pory: w Windows 10 cienka jasna linia i nierówny cień przy zaokrąglonych rogach okna.
+
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
 [简体中文](README.zh-Hans.md) ·

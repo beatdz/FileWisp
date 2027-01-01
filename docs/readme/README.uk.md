@@ -6,6 +6,10 @@
 
 <p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
 
+<!-- status -->
+> [!IMPORTANT]
+> **Рання версія: у ній ще багато помилок.** Виправлення в роботі. Відомо наразі: у Windows 10 біля заокруглених кутів вікна видно тонку світлу лінію та нерівну тінь.
+
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
 [简体中文](README.zh-Hans.md) ·

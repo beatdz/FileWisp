@@ -6,6 +6,10 @@
 
 <p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
 
+<!-- status -->
+> [!IMPORTANT]
+> **Ранняя версия: в ней ещё много ошибок.** Исправления в работе. Известно на данный момент: в Windows 10 у скруглённых углов окна видна тонкая светлая линия и неровная тень.
+
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
 [简体中文](README.zh-Hans.md) ·

@@ -8,6 +8,9 @@
 
 <p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
 
+<!-- status -->
+> **نسخهٔ اولیه است و هنوز اشکال‌های زیادی دارد.** رفع آن‌ها ادامه دارد. مورد شناخته‌شده تا اینجا: در Windows 10، خط روشن نازک و سایهٔ ناهموار در گوشه‌های گرد پنجره.
+
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
 [简体中文](README.zh-Hans.md) ·

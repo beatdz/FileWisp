@@ -6,6 +6,10 @@
 
 <p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
 
+<!-- status -->
+> [!IMPORTANT]
+> **รุ่นแรกเริ่ม ยังมีข้อบกพร่องอีกมาก** กำลังแก้ไขอยู่ ที่ทราบแล้ว: บน Windows 10 มีเส้นสว่างบาง ๆ และเงาไม่สม่ำเสมอที่มุมโค้งของหน้าต่าง
+
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
 [简体中文](README.zh-Hans.md) ·

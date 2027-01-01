@@ -8,6 +8,9 @@
 
 <p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
 
+<!-- status -->
+> **نسخة مبكرة وما زالت فيها أخطاء كثيرة.** والعمل على إصلاحها مستمر. المعروف حتى الآن: في Windows 10 يظهر خط فاتح رفيع وظل غير منتظم عند زوايا النافذة المستديرة.
+
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
 [简体中文](README.zh-Hans.md) ·

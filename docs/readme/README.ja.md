@@ -6,6 +6,10 @@
 
 <p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
 
+<!-- status -->
+> [!IMPORTANT]
+> **初期バージョンのため、まだ多くの不具合があります。** 修正を続けています。確認済みの不具合：Windows 10 で、ウィンドウの丸い角に細い明るい線が出て、影も不自然になります。
+
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
 [简体中文](README.zh-Hans.md) ·

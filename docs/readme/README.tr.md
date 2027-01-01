@@ -6,6 +6,10 @@
 
 <p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
 
+<!-- status -->
+> [!IMPORTANT]
+> **Erken sürüm: hâlâ çok sayıda hata var.** Düzeltmeler sürüyor. Şimdiye kadar bilinen: Windows 10’da pencerenin yuvarlak köşelerinde ince, açık renkli bir çizgi ve düzensiz bir gölge.
+
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
 [简体中文](README.zh-Hans.md) ·

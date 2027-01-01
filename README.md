@@ -6,6 +6,10 @@
 
 <p align="center" dir="ltr">From Vietnam with Love <img src="docs/vietnam.svg" height="14" alt="🇻🇳"></p>
 
+<!-- status -->
+> [!IMPORTANT]
+> **Early version: it still has many bugs.** Fixes are on the way. Known so far: on Windows 10, a thin light line and an uneven shadow at the rounded corners of the window.
+
 [Tiếng Việt](docs/readme/README.vi.md) ·
 [简体中文](docs/readme/README.zh-Hans.md) ·
 [繁體中文](docs/readme/README.zh-Hant.md) ·

@@ -6,6 +6,10 @@
 
 <p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
 
+<!-- status -->
+> [!IMPORTANT]
+> **这是早期版本，仍有许多错误。** 正在继续修复。目前已知：在 Windows 10 上，窗口圆角处有一条细亮线，阴影也不均匀。
+
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
 **简体中文** ·

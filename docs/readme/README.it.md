@@ -6,6 +6,10 @@
 
 <p align="center" dir="ltr">From Vietnam with Love <img src="../vietnam.svg" height="14" alt="🇻🇳"></p>
 
+<!-- status -->
+> [!IMPORTANT]
+> **Versione iniziale: ci sono ancora molti bug.** Le correzioni sono in arrivo. Noto finora: su Windows 10, una sottile linea chiara e un’ombra irregolare agli angoli arrotondati della finestra.
+
 [English](../../README.md) ·
 [Tiếng Việt](README.vi.md) ·
 [简体中文](README.zh-Hans.md) ·
