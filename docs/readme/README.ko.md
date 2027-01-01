@@ -92,7 +92,7 @@ FileWisp는 AI가 만든 제품입니다. 사용자 [beatdz](https://github.com/
 FileWisp에는 Everything의 코드가 전혀 없고, voidtools와 아무 관계가 없습니다.
 
 <!-- thanks -->
-**voidtools의 [Everything](https://www.voidtools.com)에 감사드립니다.** 아이디어를 주었을 뿐 아니라 제품 자체도 매우 훌륭합니다. FileWisp를 쓰기 전에 Everything을 먼저 써 볼 만한 가치가 충분합니다.
+**voidtools의 [Everything](https://www.voidtools.com)에 감사드립니다.** 아이디어를 주었을 뿐 아니라 제품 자체도 매우 훌륭합니다. FileWisp를 쓰기 전에 Everything을 먼저 써 볼 만한 가치가 충분합니다. 후원하고 싶다면 FileWisp 대신 [voidtools에 후원](https://www.voidtools.com/donate/)해 주세요.
 
 ## 더 보기
 

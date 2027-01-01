@@ -87,7 +87,7 @@ FileWisp, yapay zekâ tarafından yapılmış bir üründür. Fikir bir kullanı
 **Fikir, voidtools'un [Everything](https://www.voidtools.com) programından geliyor**; dosya aramanın ne kadar hızlı olabileceğini gösteren program oydu. İstek, daha hızlı, daha hafif ve daha iyi bir şey yapmaktı. Bu bir hedeftir, test sonucu değil: FileWisp yeni bir program, Everything ile karşılaştırmalı olarak ölçülmedi ve Everything, FileWisp'in yapamadığı pek çok şeyi yapabiliyor. FileWisp, Everything'den hiçbir kod içermez ve voidtools ile hiçbir bağlantısı yoktur.
 
 <!-- thanks -->
-**voidtools’un [Everything](https://www.voidtools.com) programına teşekkürler:** hem fikir için hem de çok iyi bir ürün olduğu için. FileWisp’i kullanmadan önce Everything’i denemeye kesinlikle değer.
+**voidtools’un [Everything](https://www.voidtools.com) programına teşekkürler:** hem fikir için hem de çok iyi bir ürün olduğu için. FileWisp’i kullanmadan önce Everything’i denemeye kesinlikle değer. Bağış yapmak isterseniz lütfen FileWisp yerine [voidtools’a bağış yapın](https://www.voidtools.com/donate/).
 
 ## Daha fazlası
 

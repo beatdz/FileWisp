@@ -96,7 +96,7 @@ Everything sait faire beaucoup de choses que FileWisp ne sait pas faire. FileWis
 n’a aucun lien avec voidtools.
 
 <!-- thanks -->
-**Merci à [Everything](https://www.voidtools.com), de voidtools,** pour l’idée et pour un très bon produit. Everything mérite vraiment d’être essayé avant d’utiliser FileWisp.
+**Merci à [Everything](https://www.voidtools.com), de voidtools,** pour l’idée et pour un très bon produit. Everything mérite vraiment d’être essayé avant d’utiliser FileWisp. Si vous souhaitez faire un don, [faites-le à voidtools](https://www.voidtools.com/donate/) plutôt qu’à FileWisp.
 
 ## En savoir plus
 

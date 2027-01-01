@@ -15,6 +15,7 @@ time spent and cost are in the README. Do not assume that a person has checked e
 speakers have checked the translations.
 
 Thank you to [Everything](https://www.voidtools.com) and voidtools for the idea and for a very good product, well worth
-trying before you use FileWisp. FileWisp has no connection with voidtools.
+trying before you use FileWisp. If you would like to donate, please
+[donate to voidtools](https://www.voidtools.com/donate/) instead of FileWisp. FileWisp has no connection with voidtools.
 
 Free for any use, under MIT or the Unlicense.

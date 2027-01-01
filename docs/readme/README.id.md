@@ -96,7 +96,7 @@ melakukan banyak hal yang tidak bisa dilakukan FileWisp. FileWisp tidak memuat k
 berhubungan dengan voidtools.
 
 <!-- thanks -->
-**Terima kasih kepada [Everything](https://www.voidtools.com) dari voidtools** atas idenya dan atas produk yang sangat bagus. Everything sangat layak dicoba sebelum Anda memakai FileWisp.
+**Terima kasih kepada [Everything](https://www.voidtools.com) dari voidtools** atas idenya dan atas produk yang sangat bagus. Everything sangat layak dicoba sebelum Anda memakai FileWisp. Jika ingin berdonasi, silakan [berdonasi ke voidtools](https://www.voidtools.com/donate/), bukan ke FileWisp.
 
 ## Selengkapnya
 

@@ -88,7 +88,7 @@
 **الفكرة مستوحاة من [Everything](https://www.voidtools.com) من voidtools**، وهو البرنامج الذي أظهر كم يمكن أن يكون البحث عن الملفات سريعًا. وكانت الأمنية الحصول على شيء أسرع وأخف وأفضل. هذا هو الهدف، وليس نتيجة اختبار: FileWisp برنامج جديد، ولم تُقَس سرعته مقارنةً ببرنامج Everything، وفي Everything أشياء كثيرة لا يستطيعها FileWisp. ولا يحتوي FileWisp على أي كود من Everything، ولا تربطه أي صلة بشركة voidtools.
 
 <!-- thanks -->
-**شكرًا لبرنامج [Everything](https://www.voidtools.com) من voidtools** على الفكرة وعلى منتج جيد جدًا. يستحق Everything أن تجرّبه قبل أن تستخدم FileWisp.
+**شكرًا لبرنامج [Everything](https://www.voidtools.com) من voidtools** على الفكرة وعلى منتج جيد جدًا. يستحق Everything أن تجرّبه قبل أن تستخدم FileWisp. وإذا رغبت في التبرع، [فتبرّع لـ voidtools](https://www.voidtools.com/donate/) بدلًا من FileWisp.
 
 ## المزيد
 

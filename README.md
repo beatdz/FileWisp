@@ -92,7 +92,7 @@ new, it has not been measured against Everything, and Everything can do many thi
 contains no code from Everything and has no connection with voidtools.
 
 <!-- thanks -->
-**Thank you to [Everything](https://www.voidtools.com) and voidtools** for the idea and for a very good product. It is well worth trying Everything before you use FileWisp.
+**Thank you to [Everything](https://www.voidtools.com) and voidtools** for the idea and for a very good product. It is well worth trying Everything before you use FileWisp. If you would like to donate, please [donate to voidtools](https://www.voidtools.com/donate/) instead of FileWisp.
 
 ---
 

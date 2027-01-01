@@ -87,7 +87,7 @@ FileWisp — це продукт, створений штучним інтеле
 **Ідея походить від програми [Everything](https://www.voidtools.com) від voidtools**, яка показала, яким швидким може бути пошук файлів. Хотілося зробити щось швидше, легше й краще. Це мета, а не результат випробувань: FileWisp — нова програма, замірів у порівнянні з Everything не проводили, і Everything уміє багато такого, чого не вміє FileWisp. У FileWisp немає коду з Everything, і цей проєкт ніяк не пов’язаний із voidtools.
 
 <!-- thanks -->
-**Дякуємо [Everything](https://www.voidtools.com) від voidtools** за ідею та за дуже хороший продукт. Everything точно варто спробувати, перш ніж користуватися FileWisp.
+**Дякуємо [Everything](https://www.voidtools.com) від voidtools** за ідею та за дуже хороший продукт. Everything точно варто спробувати, перш ніж користуватися FileWisp. Якщо хочете зробити пожертву, [підтримайте voidtools](https://www.voidtools.com/donate/), а не FileWisp.
 
 ## Докладніше
 

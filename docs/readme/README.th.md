@@ -93,7 +93,7 @@ FileWisp เป็นผลงานที่สร้างโดย AI ผู�
 อยู่เลย และไม่มีความเกี่ยวข้องกับ voidtools
 
 <!-- thanks -->
-**ขอขอบคุณ [Everything](https://www.voidtools.com) จาก voidtools** สำหรับแนวคิดและผลิตภัณฑ์ที่ดีมาก Everything คุ้มค่าที่จะลองใช้ก่อนใช้ FileWisp
+**ขอขอบคุณ [Everything](https://www.voidtools.com) จาก voidtools** สำหรับแนวคิดและผลิตภัณฑ์ที่ดีมาก Everything คุ้มค่าที่จะลองใช้ก่อนใช้ FileWisp หากต้องการบริจาค โปรด[บริจาคให้ voidtools](https://www.voidtools.com/donate/) แทน FileWisp
 
 ## เพิ่มเติม
 

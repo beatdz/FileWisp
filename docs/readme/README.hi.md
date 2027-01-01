@@ -87,7 +87,7 @@ FileWisp AI का बनाया हुआ प्रोग्राम है�
 **यह विचार voidtools के [Everything](https://www.voidtools.com) प्रोग्राम से आया है**, जिसने दिखाया कि फ़ाइलें कितनी तेज़ी से खोजी जा सकती हैं। चाह थी कुछ और तेज़, हल्का और बेहतर बनाने की। यह एक लक्ष्य है, किसी जाँच का नतीजा नहीं: FileWisp नया है, इसे Everything के मुकाबले मापा नहीं गया है, और Everything बहुत से ऐसे काम कर सकता है जो FileWisp नहीं कर सकता। FileWisp में Everything का कोई कोड नहीं है और voidtools से इसका कोई संबंध नहीं है।
 
 <!-- thanks -->
-**voidtools के [Everything](https://www.voidtools.com) का धन्यवाद**, इस विचार के लिए और एक बहुत अच्छे प्रोग्राम के लिए। FileWisp इस्तेमाल करने से पहले Everything को आज़माना सच में फ़ायदेमंद है।
+**voidtools के [Everything](https://www.voidtools.com) का धन्यवाद**, इस विचार के लिए और एक बहुत अच्छे प्रोग्राम के लिए। FileWisp इस्तेमाल करने से पहले Everything को आज़माना सच में फ़ायदेमंद है। अगर आप दान देना चाहें, तो कृपया FileWisp के बजाय [voidtools को दान दें](https://www.voidtools.com/donate/)।
 
 ## और जानकारी
 

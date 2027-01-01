@@ -95,7 +95,7 @@ non il risultato di un test: FileWisp è nuovo, non è stato misurato a confront
 molte cose che FileWisp non sa fare. FileWisp non contiene codice di Everything e non ha alcun legame con voidtools.
 
 <!-- thanks -->
-**Grazie a [Everything](https://www.voidtools.com) di voidtools** per l’idea e per un prodotto molto valido. Vale davvero la pena provare Everything prima di usare FileWisp.
+**Grazie a [Everything](https://www.voidtools.com) di voidtools** per l’idea e per un prodotto molto valido. Vale davvero la pena provare Everything prima di usare FileWisp. Per fare una donazione, [donate a voidtools](https://www.voidtools.com/donate/) invece che a FileWisp.
 
 ## Altro
 

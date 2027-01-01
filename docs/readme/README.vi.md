@@ -93,7 +93,7 @@ FileWisp còn mới, chưa được đo so sánh với Everything, và Everythin
 FileWisp không chứa đoạn code nào của Everything và không liên quan gì đến voidtools.
 
 <!-- thanks -->
-**Xin cảm ơn [Everything](https://www.voidtools.com) của voidtools** vì ý tưởng và vì một sản phẩm rất tốt. Everything rất đáng để bạn trải nghiệm trước khi dùng FileWisp.
+**Xin cảm ơn [Everything](https://www.voidtools.com) của voidtools** vì ý tưởng và vì một sản phẩm rất tốt. Everything rất đáng để bạn trải nghiệm trước khi dùng FileWisp. Nếu bạn muốn donate (ủng hộ tiền), hãy [donate cho voidtools](https://www.voidtools.com/donate/) thay vì cho FileWisp nhé.
 
 ## Xem thêm
 

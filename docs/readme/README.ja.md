@@ -93,7 +93,7 @@ Everything との比較測定はしていません。また、Everything には 
 Everything のコードは一切含まれておらず、voidtools とは何の関係もありません。
 
 <!-- thanks -->
-**voidtools の [Everything](https://www.voidtools.com) に感謝します。** アイデアをもらっただけでなく、製品としてもとても優れています。FileWisp を使う前に、ぜひ一度 Everything を試してみてください。
+**voidtools の [Everything](https://www.voidtools.com) に感謝します。** アイデアをもらっただけでなく、製品としてもとても優れています。FileWisp を使う前に、ぜひ一度 Everything を試してみてください。寄付をお考えの場合は、FileWisp ではなく [voidtools に寄付](https://www.voidtools.com/donate/)してください。
 
 ## くわしく
 

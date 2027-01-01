@@ -94,7 +94,7 @@ o FileWisp é novo, não foi medido em comparação com o Everything, e o Everyt
 faz. O FileWisp não contém código do Everything e não tem nenhuma ligação com a voidtools.
 
 <!-- thanks -->
-**Obrigado ao [Everything](https://www.voidtools.com), da voidtools,** pela ideia e por um produto muito bom. Vale muito a pena experimentar o Everything antes de usar o FileWisp.
+**Obrigado ao [Everything](https://www.voidtools.com), da voidtools,** pela ideia e por um produto muito bom. Vale muito a pena experimentar o Everything antes de usar o FileWisp. Se quiser fazer uma doação, [doe para a voidtools](https://www.voidtools.com/donate/) em vez do FileWisp.
 
 ## Mais informações
 
