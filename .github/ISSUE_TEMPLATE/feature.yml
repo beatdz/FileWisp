@@ -1,0 +1,17 @@
+name: Idea
+description: Suggest something new or better
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: Any language is fine. FileWisp aims to stay small and fast, so not every idea will fit.
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?

@@ -1,0 +1,47 @@
+name: Bug
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Any language is fine. Please remove private file names from text and screenshots.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen again?
+      placeholder: |
+        1. Open FileWisp
+        2. Type ...
+  - type: input
+    id: version
+    attributes:
+      label: FileWisp version
+      description: Menu, then About FileWisp
+      placeholder: 0.0.1
+    validations:
+      required: true
+  - type: dropdown
+    id: build
+    attributes:
+      label: Which download?
+      options: [x64, x86, Built from source, Not sure]
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Press Win+R, type winver
+      placeholder: Windows 11 25H2
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Error log
+      description: The end of %LOCALAPPDATA%\FileWisp\log.txt, if there is one. Look through it before you post it.
+      render: text

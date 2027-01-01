@@ -1,0 +1,21 @@
+# crt-static: no Visual C++ runtime to install.
+# DEPENDENTLOADFLAG: load DLLs from System32 only, never a planted one next to the exe.
+[target.x86_64-pc-windows-msvc]
+rustflags = [
+  "-Ctarget-feature=+crt-static",
+  "-Clink-arg=/DEPENDENTLOADFLAG:0x800",
+]
+
+[target.aarch64-pc-windows-msvc]
+rustflags = [
+  "-Ctarget-feature=+crt-static",
+  "-Clink-arg=/DEPENDENTLOADFLAG:0x800",
+]
+
+# LARGEADDRESSAWARE: 4 GB of addresses instead of 2 on 64-bit Windows, which the index of a big drive needs.
+[target.i686-pc-windows-msvc]
+rustflags = [
+  "-Ctarget-feature=+crt-static",
+  "-Clink-arg=/DEPENDENTLOADFLAG:0x800",
+  "-Clink-arg=/LARGEADDRESSAWARE",
+]

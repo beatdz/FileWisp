@@ -1,0 +1,14 @@
+FileWisp is free and open source software.
+
+You may use it under either of these two licences. Pick the one you prefer:
+
+  - The Unlicense   see the file UNLICENSE     (public domain, no conditions)
+  - MIT License     see the file LICENSE-MIT   (keep the copyright notice)
+
+SPDX-License-Identifier: MIT OR Unlicense
+
+The program also contains small parts made by other people under their own
+free licences. They are listed in THIRD-PARTY.md. If you share the program,
+keep that file with it.
+
+Contributions are accepted under the same two licences.

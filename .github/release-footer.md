@@ -1,0 +1,16 @@
+## Before you download
+
+**The exe files are not code signed.** Windows SmartScreen and some antivirus programs may warn about them or block
+them. Check your file before you run it:
+
+- `Get-FileHash .\FileWisp-*.zip` in PowerShell must give the value listed in `SHA256SUMS.txt`.
+- `gh attestation verify <file>.zip -R beatdz/FileWisp` checks that GitHub Actions built the zip from this source code.
+
+Use `windows-x64` on almost every PC, `windows-x86` on 32-bit Windows, and `windows-arm64` on a PC with an ARM chip such
+as Snapdragon.
+
+**Made by AI.** A user, beatdz, had the idea and told the AI what to build. Claude, an AI by Anthropic, wrote the code,
+tests, documents and translations. Do not assume that a person has checked every line of code, or that native speakers
+have checked the translations.
+
+Inspired by Everything from voidtools, with no connection to it. Free for any use, under MIT or the Unlicense.

@@ -1,0 +1,178 @@
+# name: English
+# search: English, United Kingdom, United States, Australia, Canada, Ireland, New Zealand, Tiếng Anh
+# FileWisp interface text. One "key = text" per line.
+# Keep every key, keep {0} {1} exactly as they are, and keep the text short: most of it sits on small buttons.
+# Do not translate: FileWisp, Windows, NTFS, key names such as Ctrl, Esc, F2.
+
+# Shown inside the empty search box
+search_hint = Search files and folders
+
+# Filter buttons (one short word each)
+f_all = All
+f_folder = Folders
+f_pic = Pictures
+f_video = Videos
+f_audio = Audio
+f_doc = Documents
+f_zip = Archives
+f_exe = Programs
+
+# Column headers
+c_name = Name
+c_path = Path
+c_size = Size
+c_date = Modified
+
+# Status line. {0} is a number that is already formatted. It can be 1, so a form such as "Items: 1" is safest
+items = Items: {0}
+selected = {0} selected
+# {0} is a percentage such as 45%
+scanning = Getting ready… {0}
+building = Almost ready…
+starting = Starting…
+nothing = Nothing found
+# Clickable text: the list is from last time and is not being kept up to date
+old_data = Out of date, click to update
+no_access = FileWisp needs your permission to find files
+# {0} is a drive letter, {1} is the reason
+skipped = Drive {0} skipped: {1}
+saved = Saved {0} lines to {1}
+
+# Menus
+m_reveal = Open file location
+m_copy_path = Copy path
+m_hide_folder = Hide this folder from results
+m_export = Save list…
+m_exclude = Hidden folders…
+m_rescan = Scan all drives again
+# Two search options: tell A from a, and tell é from e
+m_case = Match case
+m_marks = Match accents
+m_auto = Windows theme
+m_light = Light theme
+m_dark = Dark theme
+m_settings = Settings…
+# Everything meant for experts is behind this one
+m_advanced = Advanced
+m_startup = Start with Windows
+m_tray = Keep running when the window is closed
+# {0} is a key combination such as Ctrl+Alt+F
+m_hotkey = Open from anywhere with {0}
+m_help = Search tips
+m_about = About
+m_install = Install…
+m_uninstall = Uninstall…
+m_exit = Exit
+m_show = Open FileWisp
+
+# Buttons
+b_ok = OK
+b_cancel = Cancel
+b_save = Save
+b_close = Close
+b_add = Add folder…
+b_exit = Exit
+b_hide = Keep running
+b_open = Open
+b_update = Update
+b_uninstall = Uninstall
+b_install = Install
+b_once = Run once
+
+# Tooltips
+t_menu = Menu
+t_min = Minimize
+t_max = Maximize
+t_restore = Restore
+t_clear = Clear
+
+# "Hidden folders" window
+exclude_text = Files in these folders will not appear in the results. One folder per line, or a whole drive such as E:
+
+# "Language" window: follow the Windows display language
+lang_auto = Same as Windows
+# Shown inside the empty search box above the list of languages
+lang_find = Find your language
+
+# Window that asks for permission the first time. Write for people who know nothing about computers.
+perm_title = FileWisp needs your permission
+perm_text = To find files instantly, FileWisp reads the names, sizes and dates of your files. It never looks inside them and never uses the internet. Windows will ask you to confirm.
+# Small text under the two big buttons "Install" and "Run once"
+perm_install = Windows asks only this time
+perm_once = Windows asks every time
+
+# Questions
+exit_title = Exit FileWisp?
+exit_text = If FileWisp keeps running, it waits quietly near the clock and finds files instantly.
+update_title = Update FileWisp?
+update_text = Version {0} is installed. This file is version {1}.
+# Shown by Windows the first time the window is closed while FileWisp keeps running
+still_running = FileWisp is still running. Click its icon near the clock to open it.
+un_title = Uninstall FileWisp?
+un_text = Only FileWisp and its settings are removed. Your own files stay as they are.
+un_done = FileWisp has been uninstalled.
+many_title = Open {0} items at once?
+
+# Errors. {0} is the reason given by Windows unless noted
+e_name = A name cannot contain these characters: {0}
+# {0} is a key combination
+e_hotkey = {0} is already used by another program.
+e_install = Installation failed: {0}
+e_uninstall = Could not uninstall: {0}
+e_export = Could not save the list: {0}
+e_service = Could not start the FileWisp service: {0}
+e_drives = Could not read any drive: {0}
+# {0} is a drive letter
+e_lost = Changes on drive {0} can no longer be followed
+e_rebuilt = The list has just changed. Please try again.
+# {0} is a number such as 10,000
+e_many = Please select no more than {0} items.
+e_unknown = Unknown error
+
+# About window
+about_text = Free and open source. No ads, no network access, no data collection.
+about_count = {0} files and folders found on this PC
+about_data = Data and error log: {0}
+# Short labels in front of a name, a link and so on
+# The person who told the AI what to build
+about_author = Directed the AI
+about_source = Source code
+about_license = License
+about_credits = Credits
+# Everything and voidtools are names, do not translate them
+about_idea = Inspired by Everything from voidtools, with the wish for something faster, lighter and better.
+about_ai = The idea is a user's. The program was written in Rust by an AI, Claude from Anthropic.
+about_trans = The translations are by AI too and may contain mistakes.
+about_report = Report a problem
+
+# Search tips: each line explains an example shown next to it
+h_all = both words, in any order
+h_accent = also finds résumé, accents are optional
+h_phrase = exactly this phrase
+h_or = either one
+h_not = without this word
+h_wild = * is anything, ? is one character
+h_drive = only on drive D
+h_path = inside matching folders
+# the example is ext:doc;docx
+h_ext = names ending in .doc or .docx
+# the examples are size:>100mb and size:1mb..5mb
+h_size = larger than 100 MB, from 1 to 5 MB
+# the examples are dm:today and dm:7d
+h_date = changed today, changed in the last 7 days
+h_kind = only files, only folders
+# the examples are pic: video: audio: doc: zip: exe:
+h_type = only pictures, only videos, and so on
+k_open = Open
+k_rename = Rename
+k_delete = Move to Recycle Bin
+k_esc = Clear, then hide
+
+# Saved list: column titles and values
+x_type = Type
+x_file = File
+x_folder = Folder
+x_size = Size (bytes)
+
+# Description of the Windows service
+svc_text = Reads the list of files on NTFS drives for FileWisp. Runs only while FileWisp is open.

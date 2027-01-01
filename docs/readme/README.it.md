@@ -1,0 +1,88 @@
+<img src="../icon.png" width="96" align="left" alt="">
+
+# FileWisp
+
+**Trova qualsiasi file del tuo PC non appena ne scrivi il nome.** Gratuito, piccolo, senza pubblicità e senza Internet. Per Windows 10 e 11.
+
+<br clear="left">
+
+[English](../../README.md) ·
+[Tiếng Việt](README.vi.md) ·
+[简体中文](README.zh-Hans.md) ·
+[繁體中文](README.zh-Hant.md) ·
+[日本語](README.ja.md) ·
+[한국어](README.ko.md) ·
+[Español](README.es.md) ·
+[Português (Brasil)](README.pt-BR.md) ·
+[Français](README.fr.md) ·
+[Deutsch](README.de.md) ·
+**Italiano** ·
+[Русский](README.ru.md) ·
+[Українська](README.uk.md) ·
+[Polski](README.pl.md) ·
+[Türkçe](README.tr.md) ·
+[العربية](README.ar.md) ·
+[فارسی](README.fa.md) ·
+[हिन्दी](README.hi.md) ·
+[বাংলা](README.bn.md) ·
+[Bahasa Indonesia](README.id.md) ·
+[ไทย](README.th.md)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../screenshot-dark.png">
+  <img src="../screenshot-light.png" alt="FileWisp che mostra i risultati di una ricerca">
+</picture>
+
+## Come scaricarlo
+
+1. Apri la [pagina di download](https://github.com/beatdz/FileWisp/releases/latest) e prendi il file adatto al tuo PC:
+
+   | Il tuo PC | Il file finisce con |
+   |---|---|
+   | Quasi tutti i PC (Intel o AMD) | `windows-x64.zip` |
+   | PC vecchio con Windows a 32 bit | `windows-x86.zip` |
+   | PC con un chip Snapdragon o un altro chip ARM | `windows-arm64.zip` |
+
+2. Apri il file zip e fai doppio clic su **FileWisp**.
+3. Scegli la lingua, poi **Installa** o **Esegui una volta**. Windows ti chiede di confermare.
+
+> [!WARNING]
+> **FileWisp non ha ancora la firma del codice**, perché un certificato di firma costa. Windows potrebbe mostrare
+> «Windows ha protetto il tuo PC». Continua solo se hai scaricato il file dalla pagina qui sopra: scegli **Ulteriori
+> informazioni** e poi **Esegui comunque**. Anche alcuni antivirus potrebbero lamentarsi. Come controllare quello che hai
+> scaricato: [Controlla il file](../../README.md#check-the-file).
+
+## Come si usa
+
+- **Scrivi una parte del nome.** I risultati appaiono subito. Accenti e maiuscole non contano, in nessuna lingua.
+- **Fai clic su un’icona** per vedere solo cartelle, immagini, video, audio, documenti, file compressi o programmi.
+- **Fai doppio clic** su un file per aprirlo. **Fai clic con il pulsante destro** per tutto il resto, come in Esplora file.
+- **Tema chiaro o scuro, 91 lingue e tutto il resto** si trovano nel pulsante **⋯**.
+- **Se chiudi la finestra**, FileWisp resta pronto vicino all’orologio. Per chiuderlo del tutto, scegli **Esci**.
+
+## È sicuro?
+
+- Legge solo il nome, la dimensione e la data dei tuoi file. Non guarda mai cosa contengono.
+- Non usa mai Internet e non ci sono account, tracciamento né pubblicità.
+- Non tocca mai i tuoi file di sua iniziativa. Vengono spostati o modificati solo quando lo fai tu; prima di eliminare
+  chiede conferma e il file va nel Cestino.
+- Per rimuoverlo, scegli **Disinstalla** nelle Impostazioni di Windows. I tuoi file restano come sono.
+
+## Fatto da un’IA, senza nasconderlo
+
+FileWisp è un prodotto fatto da un’IA. L’idea è di [beatdz](https://github.com/beatdz), che usa il programma e ha detto
+all’IA cosa creare. L’IA, Claude di Anthropic (tramite Claude Code), ha scritto il programma in Rust, insieme ai test, a
+questi testi e a tutte le traduzioni. beatdz ha provato il programma e ha dato le indicazioni. Non dare per scontato che
+una persona abbia controllato ogni riga di codice, né che dei madrelingua abbiano controllato le traduzioni. Le
+correzioni sono benvenute.
+
+**L’idea viene da [Everything](https://www.voidtools.com) di voidtools**, il programma che ha dimostrato quanto può essere
+veloce la ricerca dei file. Il desiderio era avere qualcosa di più veloce, più leggero e migliore. Questo è l’obiettivo,
+non il risultato di un test: FileWisp è nuovo, non è stato misurato a confronto con Everything, ed Everything sa fare
+molte cose che FileWisp non sa fare. FileWisp non contiene codice di Everything e non ha alcun legame con voidtools.
+
+## Altro
+
+La sintassi di ricerca, i limiti, la sicurezza, la compilazione dal codice sorgente e la licenza si trovano nel
+[README in inglese](../../README.md#for-technical-users). FileWisp è gratuito per qualsiasi uso, con licenza MIT o
+Unlicense.

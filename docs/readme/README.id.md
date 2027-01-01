@@ -1,0 +1,89 @@
+<img src="../icon.png" width="96" align="left" alt="">
+
+# FileWisp
+
+**Temukan file apa pun di PC begitu Anda mengetik namanya.** Gratis, kecil, tanpa iklan, tanpa internet. Untuk Windows 10 dan 11.
+
+<br clear="left">
+
+[English](../../README.md) ·
+[Tiếng Việt](README.vi.md) ·
+[简体中文](README.zh-Hans.md) ·
+[繁體中文](README.zh-Hant.md) ·
+[日本語](README.ja.md) ·
+[한국어](README.ko.md) ·
+[Español](README.es.md) ·
+[Português (Brasil)](README.pt-BR.md) ·
+[Français](README.fr.md) ·
+[Deutsch](README.de.md) ·
+[Italiano](README.it.md) ·
+[Русский](README.ru.md) ·
+[Українська](README.uk.md) ·
+[Polski](README.pl.md) ·
+[Türkçe](README.tr.md) ·
+[العربية](README.ar.md) ·
+[فارسی](README.fa.md) ·
+[हिन्दी](README.hi.md) ·
+[বাংলা](README.bn.md) ·
+**Bahasa Indonesia** ·
+[ไทย](README.th.md)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../screenshot-dark.png">
+  <img src="../screenshot-light.png" alt="FileWisp menampilkan hasil pencarian">
+</picture>
+
+## Unduh
+
+1. Buka [halaman unduhan](https://github.com/beatdz/FileWisp/releases/latest), lalu ambil file yang cocok untuk PC Anda:
+
+   | PC Anda | Nama file berakhiran |
+   |---|---|
+   | Hampir semua PC (Intel atau AMD) | `windows-x64.zip` |
+   | PC lama dengan Windows 32-bit | `windows-x86.zip` |
+   | PC dengan chip Snapdragon atau ARM lainnya | `windows-arm64.zip` |
+
+2. Buka file zip, lalu klik dua kali **FileWisp**.
+3. Pilih bahasa Anda, lalu pilih **Instal** atau **Jalankan sekali**. Windows akan meminta konfirmasi Anda.
+
+> [!WARNING]
+> **FileWisp belum memiliki tanda tangan digital (code signing)**, karena sertifikatnya berbayar. Windows mungkin
+> menampilkan "Windows protected your PC". Lanjutkan hanya jika Anda mengunduh file dari halaman di atas: pilih
+> **More info** (Info selengkapnya), lalu **Run anyway** (Tetap jalankan).
+> Sebagian antivirus mungkin juga memberi peringatan. Cara memeriksa unduhan Anda: [Periksa file](../../README.md#check-the-file).
+
+## Cara pakai
+
+- **Ketik sebagian nama file.** Hasil langsung muncul. Aksen dan huruf besar/kecil tidak berpengaruh, dalam bahasa apa pun.
+- **Klik ikon** untuk melihat folder, gambar, video, audio, dokumen, arsip, atau program saja.
+- **Klik dua kali** untuk membuka file. **Klik kanan** untuk tindakan lainnya, seperti di File Explorer.
+- **Tema terang atau gelap, 91 bahasa, dan pengaturan lainnya** ada di tombol **⋯**.
+- **Menutup jendela** membuat FileWisp tetap siaga di dekat jam. Untuk menghentikannya sepenuhnya, pilih **Keluar**.
+
+## Apakah aman?
+
+- FileWisp hanya membaca nama, ukuran, dan tanggal file Anda. Isinya tidak pernah dilihat.
+- Tidak pernah memakai internet, tanpa akun, tanpa pelacakan, tanpa iklan.
+- Tidak pernah menyentuh file Anda atas kemauannya sendiri. File hanya dipindahkan atau diubah jika Anda yang
+  melakukannya. Sebelum menghapus, FileWisp bertanya dulu, lalu memindahkan file ke Keranjang Sampah.
+- Untuk menghapus FileWisp, pilih **Hapus instalan** di Pengaturan Windows. File Anda tetap utuh.
+
+## Dibuat oleh AI, dan tidak disembunyikan
+
+FileWisp adalah produk buatan AI. Seorang pengguna, [beatdz](https://github.com/beatdz), punya idenya dan memberi tahu
+AI apa yang harus dibuat. AI tersebut, Claude dari Anthropic (lewat Claude Code), menulis program ini dengan Rust,
+beserta pengujian, teks-teks ini, dan semua terjemahan. Pengguna mencoba aplikasinya dan memberi arahan. Jangan
+menganggap sudah ada orang yang memeriksa setiap baris kode, atau penutur asli sudah memeriksa terjemahannya. Koreksi
+dari Anda sangat diterima.
+
+**Idenya berasal dari [Everything](https://www.voidtools.com) buatan voidtools**, program yang menunjukkan betapa cepatnya
+pencarian file bisa dilakukan. Keinginannya adalah membuat sesuatu yang lebih cepat, lebih ringan, dan lebih baik. Itu
+tujuan, bukan hasil uji: FileWisp masih baru, belum pernah diukur perbandingannya dengan Everything, dan Everything bisa
+melakukan banyak hal yang tidak bisa dilakukan FileWisp. FileWisp tidak memuat kode apa pun dari Everything dan tidak
+berhubungan dengan voidtools.
+
+## Selengkapnya
+
+Sintaks pencarian, batasan, keamanan, cara membangun dari kode sumber, dan lisensi ada di
+[README bahasa Inggris](../../README.md#for-technical-users). FileWisp bebas dipakai untuk keperluan apa pun, dengan
+lisensi MIT atau Unlicense.
