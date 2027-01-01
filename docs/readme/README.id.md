@@ -77,16 +77,14 @@ menganggap sudah ada orang yang memeriksa setiap baris kode, atau penutur asli s
 dari Anda sangat diterima.
 
 <!-- facts -->
-
-| | |
-|---|---|
-| Model AI | Claude Opus 5.6. Sebagian besar terjemahan dikerjakan agen pembantu dengan Claude Sonnet 5.6 |
-| Setelan effort | `xhigh`, untuk seluruh pekerjaan |
-| Mulai | 2027-01-01 23:17 (UTC+7) |
-| Selesai (versi 0.0.1) | 2027-01-02 01:49 (UTC+7) |
-| Waktu pengerjaan | sekitar 2 jam 31 menit, dari permintaan pertama sampai rilis ini |
-| Biaya | sekitar 88 dolar AS pemakaian AI menurut harga API publik Anthropic, dihitung dari log sesi. Ini perkiraan, bukan tagihan |
-
+<table>
+<tr><td>Model AI</td><td>Claude Opus 5.6. Sebagian besar terjemahan dikerjakan agen pembantu dengan Claude Sonnet 5.6</td></tr>
+<tr><td>Setelan effort</td><td><code>xhigh</code>, untuk seluruh pekerjaan</td></tr>
+<tr><td>Mulai</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
+<tr><td>Selesai (versi 0.0.1)</td><td>2027-01-02 01:49 (UTC+7)</td></tr>
+<tr><td>Waktu pengerjaan</td><td>sekitar 2 jam 32 menit, dari permintaan pertama sampai rilis ini</td></tr>
+<tr><td>Biaya</td><td>sekitar 88 dolar AS pemakaian AI menurut harga API publik Anthropic, dihitung dari log sesi. Ini perkiraan, bukan tagihan</td></tr>
+</table>
 <!-- /facts -->
 
 **Idenya berasal dari [Everything](https://www.voidtools.com) buatan voidtools**, program yang menunjukkan betapa cepatnya

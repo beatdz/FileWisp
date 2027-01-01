@@ -74,16 +74,14 @@ texts and all translations. The user tried the app and gave directions. Do not a
 line of code, or that native speakers have checked the translations. Corrections are welcome.
 
 <!-- facts -->
-
-| | |
-|---|---|
-| AI model | Claude Opus 5.6. Helpers running Claude Sonnet 5.6 did most of the translating |
-| Effort setting | `xhigh`, for all of the work |
-| Started | 2027-01-01 23:17 (UTC+7) |
-| Finished (version 0.0.1) | 2027-01-02 01:49 (UTC+7) |
-| Time spent | about 2 h 31 min, from the first request to this release |
-| Cost | about US$88 of AI usage at Anthropic’s public API prices, worked out from the session log. It is an estimate, not a bill |
-
+<table>
+<tr><td>AI model</td><td>Claude Opus 5.6. Helpers running Claude Sonnet 5.6 did most of the translating</td></tr>
+<tr><td>Effort setting</td><td><code>xhigh</code>, for all of the work</td></tr>
+<tr><td>Started</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
+<tr><td>Finished (version 0.0.1)</td><td>2027-01-02 01:49 (UTC+7)</td></tr>
+<tr><td>Time spent</td><td>about 2 h 32 min, from the first request to this release</td></tr>
+<tr><td>Cost</td><td>about US$88 of AI usage at Anthropic’s public API prices, worked out from the session log. It is an estimate, not a bill</td></tr>
+</table>
 <!-- /facts -->
 
 **The idea comes from [Everything](https://www.voidtools.com) by voidtools**, the program that showed how fast file
@@ -176,12 +174,12 @@ No graphics card is needed. The window is drawn by the processor, and only when 
 Measured on one PC with a pre-release build, so treat these as an example, not a promise: Intel i5-12400F, 32 GB of
 RAM, 13.8 million files and folders on three NTFS drives.
 
-| | |
-|---|---|
-| A typical name search | about 6 ms |
-| Private memory while open | about 10 to 20 MB |
-| CPU while hidden | near 0% |
-| First indexing | about 15 seconds, and briefly about 880 MB of RAM |
+<table>
+<tr><td>A typical name search</td><td>about 6 ms</td></tr>
+<tr><td>Private memory while open</td><td>about 10 to 20 MB</td></tr>
+<tr><td>CPU while hidden</td><td>near 0%</td></tr>
+<tr><td>First indexing</td><td>about 15 seconds, and briefly about 880 MB of RAM</td></tr>
+</table>
 
 First indexing takes time and memory in proportion to the number of files, so most PCs need much less.
 

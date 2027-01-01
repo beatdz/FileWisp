@@ -75,16 +75,14 @@ FileWisp は AI が作った製品です。ユーザーの [beatdz](https://gith
 修正のご指摘を歓迎します。
 
 <!-- facts -->
-
-| | |
-|---|---|
-| AI モデル | Claude Opus 5.6。翻訳の大部分は Claude Sonnet 5.6 で動く補助エージェントが担当 |
-| Effort 設定 | `xhigh`、すべての作業で使用 |
-| 開始 | 2027-01-01 23:17 (UTC+7) |
-| 完了（バージョン 0.0.1） | 2027-01-02 01:49 (UTC+7) |
-| かかった時間 | 約 2 時間 31 分（最初の依頼からこのリリースまで） |
-| 費用 | AI の利用量は約 88 米ドル。セッションの記録から Anthropic の公開 API 価格で換算した推定額で、請求額ではありません |
-
+<table>
+<tr><td>AI モデル</td><td>Claude Opus 5.6。翻訳の大部分は Claude Sonnet 5.6 で動く補助エージェントが担当</td></tr>
+<tr><td>Effort 設定</td><td><code>xhigh</code>、すべての作業で使用</td></tr>
+<tr><td>開始</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
+<tr><td>完了（バージョン 0.0.1）</td><td>2027-01-02 01:49 (UTC+7)</td></tr>
+<tr><td>かかった時間</td><td>約 2 時間 32 分（最初の依頼からこのリリースまで）</td></tr>
+<tr><td>費用</td><td>AI の利用量は約 88 米ドル。セッションの記録から Anthropic の公開 API 価格で換算した推定額で、請求額ではありません</td></tr>
+</table>
 <!-- /facts -->
 
 **アイデアのもとは、voidtools の [Everything](https://www.voidtools.com) です**。ファイル検索がどれほど速くできるかを示したソフトです。

@@ -77,16 +77,14 @@ personne a vérifié chaque ligne de code, ni que des locuteurs natifs ont véri
 les bienvenues.
 
 <!-- facts -->
-
-| | |
-|---|---|
-| Modèle d’IA | Claude Opus 5.6. Des agents auxiliaires utilisant Claude Sonnet 5.6 ont fait la plus grande partie des traductions |
-| Niveau d’effort (effort) | `xhigh`, pour tout le travail |
-| Début | 2027-01-01 23:17 (UTC+7) |
-| Fin (version 0.0.1) | 2027-01-02 01:49 (UTC+7) |
-| Temps passé | environ 2 h 31 min, de la première demande à cette version |
-| Coût | environ 88 USD d’utilisation de l’IA aux prix publics de l’API d’Anthropic, calculés à partir du journal de la session. C’est une estimation, pas une facture |
-
+<table>
+<tr><td>Modèle d’IA</td><td>Claude Opus 5.6. Des agents auxiliaires utilisant Claude Sonnet 5.6 ont fait la plus grande partie des traductions</td></tr>
+<tr><td>Niveau d’effort (effort)</td><td><code>xhigh</code>, pour tout le travail</td></tr>
+<tr><td>Début</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
+<tr><td>Fin (version 0.0.1)</td><td>2027-01-02 01:49 (UTC+7)</td></tr>
+<tr><td>Temps passé</td><td>environ 2 h 32 min, de la première demande à cette version</td></tr>
+<tr><td>Coût</td><td>environ 88 USD d’utilisation de l’IA aux prix publics de l’API d’Anthropic, calculés à partir du journal de la session. C’est une estimation, pas une facture</td></tr>
+</table>
 <!-- /facts -->
 
 **L’idée vient d’[Everything](https://www.voidtools.com) de voidtools**, le logiciel qui a montré à quel point la

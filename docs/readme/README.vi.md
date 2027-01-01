@@ -75,16 +75,14 @@ thử, những dòng chữ này và tất cả bản dịch. Người dùng đã
 kiểm tra từng dòng code, hay người bản xứ đã kiểm tra các bản dịch. Rất mong bạn góp ý để sửa.
 
 <!-- facts -->
-
-| | |
-|---|---|
-| Mô hình AI | Claude Opus 5.6. Phần lớn việc dịch do các trợ lý phụ chạy Claude Sonnet 5.6 làm |
-| Mức effort | `xhigh`, cho toàn bộ công việc |
-| Bắt đầu | 2027-01-01 23:17 (UTC+7) |
-| Kết thúc (bản 0.0.1) | 2027-01-02 01:49 (UTC+7) |
-| Thời gian làm | khoảng 2 giờ 31 phút, từ yêu cầu đầu tiên đến bản phát hành này |
-| Chi phí | khoảng 88 USD tiền dùng AI, quy đổi theo giá API công khai của Anthropic từ nhật ký phiên làm việc. Đây là ước tính, không phải hoá đơn |
-
+<table>
+<tr><td>Mô hình AI</td><td>Claude Opus 5.6. Phần lớn việc dịch do các trợ lý phụ chạy Claude Sonnet 5.6 làm</td></tr>
+<tr><td>Mức effort</td><td><code>xhigh</code>, cho toàn bộ công việc</td></tr>
+<tr><td>Bắt đầu</td><td>2027-01-01 23:17 (UTC+7)</td></tr>
+<tr><td>Kết thúc (bản 0.0.1)</td><td>2027-01-02 01:49 (UTC+7)</td></tr>
+<tr><td>Thời gian làm</td><td>khoảng 2 giờ 32 phút, từ yêu cầu đầu tiên đến bản phát hành này</td></tr>
+<tr><td>Chi phí</td><td>khoảng 88 USD tiền dùng AI, quy đổi theo giá API công khai của Anthropic từ nhật ký phiên làm việc. Đây là ước tính, không phải hoá đơn</td></tr>
+</table>
 <!-- /facts -->
 
 **Ý tưởng đến từ [Everything](https://www.voidtools.com) của voidtools**, phần mềm đã cho thấy việc tìm file có thể nhanh
